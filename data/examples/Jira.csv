@@ -1,0 +1,2333 @@
+﻿Summary,Issue key,Issue id,Issue Type,Status,Project key,Project name,Project type,Project lead,Project lead id,Project description,Project url,Priority,Resolution,Assignee,Assignee Id,Reporter,Reporter Id,Creator,Creator Id,Created,Updated,Last Viewed,Resolved,Due date,Votes,Description,Environment,Watchers,Watchers,Watchers,Watchers,Watchers Id,Watchers Id,Watchers Id,Watchers Id,Original estimate,Remaining Estimate,Time Spent,Work Ratio,Σ Original Estimate,Σ Remaining Estimate,Σ Time Spent,Security Level,Outward issue link (Blocks),Outward issue link (Blocks),Outward issue link (Polaris work item link),Outward issue link (Relates),Inward issue link (Test),Inward issue link (implementing),Outward issue link (implementing),Custom field (12-Pay),Custom field (12-Pay MDR),Custom field (3-Pay),Custom field (3-Pay MDR),Custom field (3PayNG設定有無),Custom field (6-Pay),Custom field (6-Pay MDR),Custom field (AI),Custom field (AIM Description),Custom field (AIMチケット),Custom field (APPEAL Type),Custom field (APS: Repo Path),Custom field (APS: Satisfaction),Custom field (ARCH Ticket),Custom field (ASSETS Location),Custom field (AWS / VPN Account Certification Type (Security Team)),Custom field (AWS Account),Custom field (AWS Account Type),Custom field (AWS Env Option),Custom field (Access End Date),Custom field (Access Start Date),Custom field (Access to Class 3 PII data),Custom field (Access to Credit Data),Custom field (Account Access Options),Custom field (Account Action),Custom field (Account Name),Custom field (Achievement),Custom field (Actual Change Start Date),Custom field (Actual Remediation End Date),Custom field (Actual results),Custom field (Additional Details),Custom field (Additional Details / Links),"Custom field (Additional Details / Links (e.g. duration, specific requirements))",Custom field (Additional Info / Links),Custom field (Additional Information),Custom field (Additional Notes),Custom field (Affected Application or Service),Custom field (Affected hardware),Custom field (Affected services),Custom field (Aggregator（包括/包括代理_親会社名）),Custom field (Alert Category),Custom field (Alert Category),Custom field (Alert ID),Custom field (Alert Impact),Custom field (Alert Impact),Custom field (Alert Information),Custom field (Alert Name),Custom field (Alert Source),Custom field (Alert Source),Custom field (Alternate Control Completion Date),Custom field (Alternative Control),Custom field (Amazon Priority),Custom field (Amount),Custom field (Amount (excl tax)),Custom field (Amount (incl tax)),Custom field (Amount Final (incl tax)),Custom field (App),Custom field (App On _ Off Application URL),Custom field (App On _ Off Confluence URL),Custom field (App On _ Off User _ License Mgmt),Custom field (App Version and Target Builds),Custom field (Application ID),Custom field (Application Number),Custom field (Application On _ Off-boarding),Custom field (Application Owner Delegate ACT Change),Custom field (Application Request Classification),Custom field (Application Type),Custom field (Application URL),Custom field (Approvals),Custom field (Approved Date),Custom field (Are there any dependencies? (e.g. with existing or planned projects / products)),Custom field (Areas to be investigated),Custom field (Areas to be investigated),Custom field (Assessment Excludable?),Custom field (Assessor),Custom field (Asset Criticality Level),Custom field (Asset Information),Custom field (Assets Impacted),Custom field (Assignment Group),Custom field (Associated Goal),Custom field (Associated Product Manager),Custom field (Atlassian Components),Custom field (Atlassian Components),Custom field (Atlassian Components),Custom field (Atlassian Components),Custom field (Atlassian Components),Custom field (Atlassian Components),Custom field (Atlassian Components),Custom field (Atlassian Components),Custom field (Atlassian Components),Custom field (Atlassian project),Custom field (Atlassian project status),Custom field (Attack Information),Custom field (Attack Information),Custom field (Attacker's Email Address),Custom field (Attacker's Email Address),Custom field (Attackers's Phone Number),Custom field (Attackers's Phone Number),Custom field (Audience),Custom field (Audience condition),Custom field (Auth Expiry in Days ※標準30日),Custom field (Authorization Expiry Days（オーソリ有効期限）),Custom field (Availability),Custom field (BD Priority),Custom field (BDPAチケット),Custom field (BX Request),Custom field (BYOD OS),Custom field (Backfill),Custom field (Backfill Date),Custom field (Backout Plan),Custom field (Backout plan),Custom field (Begin Date),Custom field (Big Bet/ Wild Card),"Custom field (Blacklist Details (link to blacklist details, if possible))",Custom field (Blacklist Type),Custom field (Brand/Reputation Impact),Custom field (Budget),Custom field (Budget),Custom field (Budget Code),Custom field (Budget Description),Custom field (Bulk remittance（一括入金）),Custom field (Business Case Document),Custom field (Business Domain),Custom field (Business Impact),Custom field (Business Impact/ Value),Custom field (Business Objective),Custom field (Business Priority),Custom field (Business Priority Category),Custom field (Business Viability),Custom field (CBT - Content 1),Custom field (CBT - Content 2),Custom field (CBT - Content 3),Custom field (CBT - Incentive 1),Custom field (CBT - Incentive 2),Custom field (CBT - Incentive 3),Custom field (CBT - Latest Link 1),Custom field (CBT - Latest Link 2),Custom field (CBT - Latest Link 3),Custom field (CBT - Mock Up 1 - Seg1),Custom field (CBT - Mock Up 1 - Seg2),Custom field (CBT - Mock Up 1 - Seg3),Custom field (CBT - Mock Up 2 - Seg1),Custom field (CBT - Mock Up 2 - Seg2),Custom field (CBT - Mock Up 2 - Seg3),Custom field (CBT - Mock Up 3 - Seg1),Custom field (CBT - Mock Up 3 - Seg2),Custom field (CBT - Mock Up 3 - Seg3),Custom field (CBT - Segment 1),Custom field (CBT - Segment 2),Custom field (CBT - Segment 3),Custom field (CBT - Threshold 1),Custom field (CBT - Threshold 2),Custom field (CBT - Threshold 3),Custom field (CISO or Delegate Approval),Custom field (CISO or Delegate Approval)Id,Custom field (CPU Speed (In GHz)),Custom field (CRISK Request Type),Custom field (CRISKチケット),Custom field (CVSS Score),Custom field (Calculate based on),Custom field (Campaign end),Custom field (Campaign start),Custom field (Cancellation reason),Custom field (Cashback condition),Custom field (Category),Custom field (Category),Custom field (Category),Custom field (Category/Item),Custom field (Change Urgency),Custom field (Change completion date),Custom field (Change reason),Custom field (Change risk),Custom field (Change start date),Custom field (Change type),Custom field (Channel),Custom field (Checklist Completed),Custom field (Checklist Content YAML),Custom field (Checklist Link),Custom field (Checklist Progress),Custom field (Checklist Progress %),Custom field (Checklist Text),Custom field (Checklist Text (view-only)),Custom field (Checkout Prod Release date),Custom field (Clarity),Custom field (Client),Custom field (Co-Responsible),Custom field (Comments),Custom field (Commission Refund（リファンド手数料返還）),Custom field (Commitment Type),Custom field (Company Level Priority),Custom field (Company Priority),Custom field (Company bottom line affected?),Custom field (Company size),Custom field (Complexity Levels),Custom field (Compliance Checklist),Custom field (Compliance Impact),Custom field (Compliance Project?),Custom field (Component Service Version),Custom field (Computer CPU Model),Custom field (Computer Display Size (Inches)),Custom field (Computer Model Name),Custom field (Computer Model Number),Custom field (Computer Primary Drive Capacity),Custom field (Computer Type),Custom field (Conclusion),Custom field (Conclusion),Custom field (Condition list),Custom field (Condition list),Custom field (Condition list),Custom field (Condition list),Custom field (Condition list),Custom field (Condition list),Custom field (Confidence),Custom field (Confidential),Custom field (Confluence Page),Custom field (Confluence Project Home),Custom field (Contract End Date),Custom field (Converted JPY (incl tax)),Custom field (Corrective Actions),Custom field (Created at (MOREMONEY)),Custom field (Creative Brief),Custom field (Cross BD Priority),Custom field (Cross Business Domain Priority),Custom field (Currency),Custom field (Currency Rate),Custom field (Custom Reporting for Merchant),Custom field (Custom Reporting for Merchant),Custom field (Customer Impact),Custom field (Customer Type),Custom field (Customer Type),Custom field (Cyber Kill Chain),Custom field (Cyber Kill Chain),Custom field (DEV cut-off date),Custom field (DIB Additional Information),Custom field (DIB Critical Request Types),Custom field (DIB External Sharing Targets),Custom field (DIB Sharing Agreement),Custom field (DIB Urgency Description),Custom field (DIB Vague Urgency),Custom field (DIH: Priority),Custom field (DSF Service/Product),Custom field (Data Change Request),Custom field (Data Service),Custom field (Data Store),Custom field (Data format),Custom field (Data format description),Custom field (Databases),Custom field (Date Of Purchase),Custom field (Date Received),Custom field (Date of Delivery),Custom field (Date of Estimated Delivery),Custom field (Date of Resolution),Custom field (Date until which refund is available),Custom field (Delivery Reviewer),Custom field (Delivery progress),Custom field (Delivery status),Custom field (Demo),Custom field (Dependency Type),Custom field (Deployment Approval),"Custom field (Deployment Content (change list, release notes or explanation))",Custom field (Deployment Link),Custom field (Deployment date),Custom field (Deployment time),"Custom field (Describe any workarounds yo are using today, if any.)",Custom field (Description (BDM-Task)),Custom field (Description (MOREMONEY)),Custom field (Description (RISKENG-Task)),Custom field (Description (TT-Support)),Custom field (Description (What do you need? Add / Change rules? Reactivate old rules?)),Custom field (Description (What do you need?)),Custom field (Description (What type of test data?)),Custom field (Description of the bug),Custom field (Designs ready),Custom field (Desired Release date),Custom field (Destination),"Custom field (Detailed overview/description of changes, project, etc..and business objectives behind those changes)",Custom field (Details),Custom field (Detected Phase),Custom field (Development),Custom field (Device Admin Access),Custom field (Device Admin Access User),Custom field (Device Serial Number),Custom field (Device Type),Custom field (Digital設定有無),Custom field (Do you have any proposed solution or any ideas you would like to share?),Custom field (Document Category),Custom field (Document Links List),Custom field (Document Type),Custom field (Documentation),Custom field (Documents),Custom field (Does security need to approve access requests?),Custom field (Downtime Notice Vendor),Custom field (Due Date),Custom field (Due by),Custom field (Duration),Custom field (Duration (days)),Custom field (E-Mail Address),Custom field (ECS Cluster),Custom field (ECサイトURL),Custom field (ECサイト名),Custom field (ELESTYLE審査完了日　※Offlineのみ),Custom field (EXCO Approver),Custom field (EXT Approver),Custom field (Effort),Custom field (Email),Custom field (Employee Account Removal Date),Custom field (Employee Contract Type),Custom field (Employee Device),Custom field (Employee External Monitor Request),Custom field (Employee First Name),Custom field (Employee Full Name),Custom field (Employee Job Title),Custom field (Employee Keyboard Language),Custom field (Employee Last Contract Date),Custom field (Employee Last Name),Custom field (Employee Last Office Date),Custom field (Employee Manager),Custom field (Employee Middle Name),Custom field (Employee Migrating From),Custom field (Employee Need Device),Custom field (Employee Office Phone Required),Custom field (Employee Position),Custom field (Employee Return to Office Date),Custom field (Employee Start Date),Custom field (Enabler Project),Custom field (Encryption),Custom field (End Date),Custom field (End date),Custom field (Engineering Approver),Custom field (Engineering Manager),Custom field (Engineering Manager Approval),Custom field (Environment),Custom field (Environment),Custom field (Epic Colour),Custom field (Epic Name),Custom field (Epic Status),Custom field (Escalation),Custom field (Escalation Time),Custom field (Escalation reason),Custom field (Estimated Business Value),Custom field (Estimated Effort),Custom field (Estimated Effort to Deliver),Custom field (Estimated Production Release Date),Custom field (Estimated Value),Custom field (Estimation (Hours)),Custom field (Evidence Location),Custom field (Exclude),Custom field (Expected Asset life),Custom field (Expected Business Impact),Custom field (Expected Paidy Share of Merchant GMV),Custom field (Expected Paidy Share of Merchant GMV),Custom field (Expected Results),Custom field (External Company),Custom field (External Company Name),Custom field (External Monitor),Custom field (External Party),Custom field (External Sharing Application),Custom field (External User Email Address),Custom field (FE Release Request date),Custom field (Feasibility),Custom field (Feedback),Custom field (File_needed_at),Custom field (Firewall Change Category),Custom field (First payment or Maximum payment or Total amount),Custom field (Fix Versions),Custom field (FlagのRisk),Custom field (Focus Area),Custom field (Focus Areas),Custom field (Folder link to upload the file),Custom field (Form Summary),Custom field (Functional Dependency),Custom field (GA/HR Approver),Custom field (GMV),Custom field (Git Commit URL),Custom field (Github Pull Request Link (if any)),Custom field (Goals),Custom field (Google Category),Custom field (Graduate Employee E-mail Address),Custom field (Groom By),Custom field (Groomed On),Custom field (Has the vendor manager been engaged?),Custom field (High Level Estimates),Custom field (High Level Estimates),Custom field (High-level estimates),Custom field (Hiring Manager Name),Custom field (Historical Data),Custom field (How many lines max in one file),Custom field (Hypothesis),Custom field (Hypothesis),Custom field (IMPACT),Custom field (IORR Allow),Custom field (ITSM: Cause),Custom field (ITSM: End Time),Custom field (ITSM: Impact),Custom field (ITSM: Improvements),Custom field (ITSM: Incident Detection Time),Custom field (ITSM: Incident Detection-Mitigation),Custom field (ITSM: Incident Detection-Mitigation Time),Custom field (ITSM: Incident Detection-Response),Custom field (ITSM: Incident Mitigation Time),Custom field (ITSM: Incident Start Detection (Hours)),Custom field (ITSM: Incident Start-Detection),Custom field (ITSM: Incident Start-Detection Time),Custom field (ITSM: Is impacting legal and compliance?),Custom field (ITSM: Post Mortem),Custom field (ITSM: Root Cause),Custom field (ITSM: Start Time),Custom field (ITSM: Summary),Custom field (Idea archived),Custom field (Idea archived on),Custom field (Idea short description),Custom field (Impact),Custom field (Impact),Custom field (Impact),Custom field (Impact),Custom field (Impact (additional details)),Custom field (Impact Assessment),Custom field (Impact on BD OR XFN KPIs),Custom field (Impact on Business),Custom field (Impact on Consumers),Custom field (Impact on Customer),Custom field (Impact on Employee),Custom field (Impact on Infrastructure),Custom field (Impact on Merchants),Custom field (Impact score),Custom field (Implementation plan),Custom field (In which app/module of the system did you find this bug?),Custom field (Incident Category),Custom field (Incident Current Status),Custom field (Incident Id),Custom field (Incident Overview),Custom field (Incident Recovery Time),Custom field (Incident Resolved),Custom field (Incident Source),Custom field (Incident Start),Custom field (Incident Start Time),Custom field (Incident Status),Custom field (Incident Title),Custom field (Incident Type),Custom field (Indicator of Compromise),Custom field (Indicator of Compromise),Custom field (Industry Affected),Custom field (Industry Affected),Custom field (Industry Affected),Custom field (Infrastructure),Custom field (Initiative Home Page),Custom field (Inquiry Type),Custom field (Insights),Custom field (Interface),Custom field (Investigation Result),Custom field (Investigation reason),Custom field (Is On-Call),Custom field (Is Sales or Client Facing),Custom field (Is an architecture Ticket Available?),"Custom field (Is the Internal/External system are critical to the organization and would cause financial and/or reputational damage if compromised, altered, or not available?)","Custom field (Is the Internal/External system process, transmit, or store confidential data?)",Custom field (Is the Internal/External systems are required to have security testing by merchants and/or regulators (PCI-DSS and so on..)?),Custom field (Is the system Externally facing and have access to internal networks?),Custom field (Is the system implemented on staging and ready for testing?),Custom field (Is this assessment excludable?),"Custom field (Is this request related to any other requests? (If yes, please provide Jira links))",Custom field (Issue / Finding Severity),Custom field (Issue Category),Custom field (Issue Classification),Custom field (Issue color),Custom field (JIRA or Confluence),Custom field (JML Request Classification),Custom field (Jira Ticket),Custom field (Jira ticket or Confluence link (if any)),Custom field (Job Grade),Custom field (Job Title),Custom field (Jobcan Offer Request ID),Custom field (Jobcan Payment Request Ticket ID),Custom field (Jobcan Payment Request URL),Custom field (Jobcan Pre-Expense Ticket ID),Custom field (Jobcan Pre-Expense URL),Custom field (Joiner/Leaver Email),Custom field (Joiner/Leaver Name),Custom field (K25 (USB-A) Security Key Bluetooth Device ID),Custom field (K32 (USB-C) Security Key Bluetooth Device ID),Custom field (Kafka Cluster),Custom field (Kafka Resource Type),Custom field (Keyboard Language),Custom field (Last update),Custom field (Latest update),Custom field (Legacy Application ID),Custom field (Limits in scala code),Custom field (Limits in scala code),"Custom field (Link to documentation, Jira stories, etc.)",Custom field (Link to previous related tickets),Custom field (Linked Request(s)),Custom field (Linked items),Custom field (List of Seller ID / User ID / Address Hash / Phone Number),Custom field (List of payments that should be accepted),Custom field (List of payments that should be accepted),Custom field (List of payments that should be accepted),Custom field (List of payments that should be rejected),Custom field (List of payments that should be rejected),Custom field (List of payments that should be rejected),Custom field (Locked forms),Custom field (MCP Risk Level),Custom field (MCP: Abandon confirm message),Custom field (MCP: Defective Confirmation Message),Custom field (MCP: Non compliant confirm message),Custom field (MCP: Slack Announcement Link),Custom field (MO Ticket No.),Custom field (MOチケットURL ※無い場合はNDAかテストアカウント同意書を添付してください),Custom field (MSPM Request),Custom field (Machine),Custom field (Mail Server IP Address),Custom field (Mail Server IP Address),Custom field (Major incident),Custom field (Manager),Custom field (Manufacturer),Custom field (Market Needs Document),Custom field (Market Strategy Document),Custom field (Master),Custom field (Max cashback amount for one consumer),Custom field (Merchant Fee),Custom field (Merchant Fee 3Pay),Custom field (Merchant Fee Refund),Custom field (Merchant ID),Custom field (Merchant ID),Custom field (Merchant ID (OIT)),Custom field (Merchant ID (Paragraph)),"Custom field (Merchant ID (old, do not use))",Custom field (Merchant Name),Custom field (Merchant Name),Custom field (Merchant Name ※最後に「 - test」と付ける),Custom field (Merchant Risk Policy),Custom field (Merchant Risk Policy設定完了日　※Offlineのみ),Custom field (Merchant Settlement Cycle),Custom field (Merchant Special Condition Approvals),Custom field (Merchant URL),Custom field (Merchant Vertical),Custom field (Merchant Vertical),Custom field (Merchant Website URL),Custom field (Merchant Yearly GMV),Custom field (Merchant Yearly GMV),Custom field (Merchant status),Custom field (Merchant/Regulation),Custom field (Merchant_ID),Custom field (Message Body),Custom field (Minimum spending amount),Custom field (New Application Name),Custom field (New Employee Name),"Custom field (New Monitors, Dashboards or Runbooks)",Custom field (New Slack Channel),Custom field (New Supplier / Vendor),Custom field (Next SLA Target Date),Custom field (Next Steps),Custom field (Next Steps),Custom field (Non-weighted Categories),Custom field (Notable Senders),Custom field (Notable Senders),Custom field (Notable Senders),Custom field (Notable Subject Lines),Custom field (Notable Subject Lines),Custom field (Notable Subject Lines),Custom field (Notable URLs/Domain),Custom field (Notable URLs/Domain),Custom field (Notable URLs/Domain),Custom field (Note for Request Type Change),Custom field (OIT Automation Batch),Custom field (OIT On-Boarding Password),Custom field (OIT On-Boarding Username),Custom field (OIT Raise on behalf of),Custom field (OIT Reminder),Custom field (OIT Reminder Status),Custom field (OIT Request Type),Custom field (OIT Test Field 01 _short text),Custom field (OIT Test Field 02 _short text),Custom field (OIT Test Field 03 _number),Custom field (OIT Test Field 04 _single dropdown),Custom field (OIT: CIC (CIC Data Managers)),Custom field (OIT: HPA (High Privilege Access)),Custom field (OIT: PAC (CIC Data Users)),Custom field (OIT: Test SLA),Custom field (OITVMS: Criticality),Custom field (OITVMS: Hostname),Custom field (OITVMS: Patch Name),Custom field (OIT_Application_ABM_List),Custom field (OIT_Application_List),Custom field (OIT_Application_Mobile_List),Custom field (ORIGINAL MO Ticket),Custom field (Office / Building),Custom field (Open forms),Custom field (Operational Changes Jira Request),Custom field (Operational Cost),Custom field (Operational categorization),Custom field (Organizations),Custom field (Other Application),Custom field (PC Keyboard),Custom field (PCI DSS SAQ Response),Custom field (PH: Reason for Decline),Custom field (PMO Support Required End Date (Tentative/Confirmed)),Custom field (PMO Support Required Start Date (Tentative/Confirmed)),Custom field (PMOSD: Request From),Custom field (PO Managers),Custom field (PO Managers),Custom field (PO Managers)Id,Custom field (PO Managers)Id,Custom field (PR URL),Custom field (PW変更 ※共有から8週間経過時はPW変更となります),Custom field (Paidy Databases),Custom field (Paidy Executive),Custom field (Paidy Organization Chart),Custom field (Paidy Positions),Custom field (Paidy Positions _ACT From),Custom field (Paidy Positions _ACT To),Custom field (Paidy利用条件（＝条件通知書の備考欄①〜③）),Custom field (Payment ID　※複数件は備考に記載),Custom field (Payment Method),Custom field (Payment list provided by merchant),Custom field (Pending reason),Custom field (Pentest Type),Custom field (Phase Effort Size),Custom field (Phishing Medium),Custom field (Phishing Medium),Custom field (Phishing Techniques),Custom field (Phone number),Custom field (Pipe Drive URL),Custom field (PipeDrive URL),Custom field (Pipedriveの対象リストURL),Custom field (Planned end),Custom field (Planned start),Custom field (Platform QA job),Custom field (Port),Custom field (Preventive Actions),Custom field (Primary Computer Storage Type),Custom field (Principal Name),Custom field (Priority),Custom field (Priority Ranking),Custom field (Problem Description),Custom field (Product),Custom field (Product Approver),Custom field (Product Category),Custom field (Product Compliance Approved),Custom field (Product Compliance Checklist Document URL),Custom field (Product Manager),Custom field (Product Owner),Custom field (Product Requirement Document (PRD)),Custom field (Product categorization),Custom field (Progress Bar),Custom field (Project Artifacts Home Page),Custom field (Project Board Approver),Custom field (Project Effort Size),Custom field (Project End Date (Tentative/Confirmed)),Custom field (Project Home Page Id),Custom field (Project Manager),Custom field (Project Name),Custom field (Project Owner),Custom field (Project Phase),Custom field (Project Phase),Custom field (Project Plan Document),Custom field (Project Priority),Custom field (Project Proposal Approval ETA),Custom field (Project Repository  URL),Custom field (Project Start Date (Tentative/Confirmed)),Custom field (Project Visibility),Custom field (Project or Space KEY),Custom field (Project or Space URL),Custom field (Project overview key),Custom field (Project overview status),Custom field (Project start),Custom field (Project target),Custom field (Proposed Solution),Custom field (Purchase Order (PO)),Custom field (Purchase Order (PO) Date),Custom field (Purchase Price),Custom field (Purchase Request Classification),Custom field (Purpose),Custom field (Purpose of Updates),Custom field (QA Approval),Custom field (QA Kick-Off Required),Custom field (QA Link),Custom field (QA Task Type),Custom field (QA cut-off date),Custom field (Question),Custom field (RCA category),Custom field (RDE Request Type),Custom field (RDE Ticket No.),Custom field (RISKENG: Development link),Custom field (RISKENG: EBV),Custom field (RISKENG: ETD),Custom field (RISKENG: Github link),Custom field (RISKENG: Pain Point),Custom field (RISKENG: depencies),Custom field (RISKENG: impact),Custom field (RISKENG: impact not solved),Custom field (RISKENG: proposed solution),Custom field (RISKENG: workarounds),Custom field (ROI or Cost-Benefit),Custom field (Ram Amount (In GB)),Custom field (Ram Speed),Custom field (Rank),Custom field (Rating),Custom field (Reason For Reopen),Custom field (Reason for Deployment),Custom field (Reason for Urgent Work),Custom field (Reason for criticality),Custom field (Reason for urgent change),Custom field (Reference),Custom field (Regression end date),Custom field (Regression start date),Custom field (Regulatory Data),Custom field (Related Release),Custom field (Release Type),Custom field (Release date),Custom field (Remediation Actions),Custom field (Remittance destination（国内送金・海外送金）),Custom field (Report Creation Ticket),Custom field (Report Frequency),Custom field (Report Name),Custom field (Report Specification),Custom field (Report Usage),Custom field (Reported by Customers),Custom field (Reported by Customers),Custom field (Reported by Internal Users),Custom field (Reported by Internal Users),Custom field (Reported issue),Custom field (Reproduction Steps / Description of issue),Custom field (Request),Custom field (Request Category),Custom field (Request Category),Custom field (Request From),Custom field (Request Source),Custom field (Request Title),Custom field (Request Type),Custom field (Request Type (PH)),Custom field (Request cut-off date),Custom field (Request language),Custom field (Request participants),Custom field (Requested Date of Delivery),Custom field (Requested From),Custom field (Requested Role),Custom field (Requester),Custom field (Research Request Details),Custom field (Resolution),Custom field (Resolution ),Custom field (Resource Availability),Custom field (Resource Name),Custom field (Responders),Custom field (Result),Custom field (Retention period),Custom field (Return on investment (ROI)),Custom field (Revision),Custom field (Risk),Custom field (Risk Consultation Types),Custom field (Risk Description),Custom field (Risk Identified Date),Custom field (Risk Levels),Custom field (Risk Owner),Custom field (Risk Register),Custom field (Risk Summary),Custom field (Risk Treatment),Custom field (Risk to Company),Custom field (RiskEng Adhoc Request),Custom field (RiskEng Request Type),Custom field (Roadmap),Custom field (Rollback Component Service Version),Custom field (Rollback Job Link / Plan),Custom field (Root cause),"Custom field (Rule Details (Who, When, What))",Custom field (RunBook),Custom field (SLA App. Manager Approval),Custom field (SLA Gov. Tickets),Custom field (SLA Manager Approval),Custom field (SLA Security Approval),Custom field (SLA Wating for ACT),Custom field (SOC Shift Information),Custom field (SOC Shift Information),Custom field (SOCSTG: Environment),Custom field (SOCSTG: Resolution),Custom field (SOCSTG: Source),Custom field (SQA Job),Custom field (SSP (Non-)Commercial),Custom field (SSP Action),Custom field (SSP LE Ticket),Custom field (SSP Operating System),Custom field (SSP SE Ticket),Custom field (Sales in Charge),Satisfaction rating,Custom field (Satisfaction date),Custom field (Scan Exemption Justification),Custom field (Score),Custom field (Security),Custom field (Security - Domain Name or URL),Custom field (Security Cascading Field),Custom field (Security Category),Custom field (Security Exception Request Type (Security Team)),Custom field (Security Incident Severity),Custom field (Security Review of Application Complete?),Custom field (Send_at),Custom field (Sentiment),Custom field (Service Account Email Address),Custom field (Service Account Source),Custom field (Service Affected (additional details)),Custom field (Service Date End),Custom field (Service Date Start),Custom field (Service Impacted),Custom field (Service Type & Impacted Component),Custom field (Service impacted),Custom field (Services Impacted),Custom field (Settlement Cycle（支払サイクル）),Custom field (Settlement Holiday Adjustment（休日調整）),Custom field (Severity),Custom field (Severity),Custom field (Severity),Custom field (Severity),Custom field (Single Pay),Custom field (Single Pay MDR),Custom field (Skill Requirements),Custom field (Slack Channel),Custom field (Slack External Connection),Custom field (Slack message status),Custom field (Solution),Custom field (Source),Custom field (Source),Custom field (Source Reference),Custom field (Source of Identification),Custom field (Spec ready),Custom field (Sprint),Custom field (Sprint Package),Custom field (Start Date),Custom field (Start date),Custom field (Status Update),Custom field (Steps to Reproduce),Custom field (Steps to reproduce),Custom field (Story Points),Custom field (Story Points Actual),Custom field (Story point estimate),Custom field (Submission date),Custom field (Submitted forms),Custom field (Summary Type),Custom field (Support For),Custom field (Supporting Documents),Custom field (System Request Classification),Custom field (Table Name),Custom field (Tags for ITSM),Custom field (Target),Custom field (Target Remediation End Date),Custom field (Target Remediation Start Date),Custom field (Target Removal Date),Custom field (Target URLs),Custom field (Target end),Custom field (Target start),Custom field (Tax Rate (%)),Custom field (Team),Custom field (Team),Custom field (Team / Project),Custom field (Team Name),Custom field (Tech Debt Category),Custom field (Tech Debt KPI),Custom field (Technical Impact),Custom field (Techniques/Medium Used),Custom field (Tentative review date),Custom field (Terraform Version),Custom field (Test Category),Custom field (Test Custom Dropdown),Custom field (Test case description (Steps/Expected Results)),Custom field (Test credentials (with different level of privilege if applicable) are available and ready to use?),Custom field (Test plan),Custom field (TestEnv),Custom field (TestPhase),Custom field (Threat Actors),Custom field (Threat Actors),Custom field (Threat modeling deliverables and other expected deliverables),Custom field (Ticket Analysis),Custom field (Time estimate),Custom field (Time to Approve Request),Custom field (Time to Response - PR),Custom field (Time to approve normal change),Custom field (Time to close after resolution),Custom field (Time to done),Custom field (Time to first response),Custom field (Time to investigate),Custom field (Time to resolution),Custom field (Time to resolve after first response),Custom field (Time to resolve for Team),Custom field (Time to review normal change),Custom field (Time to triage normal change),Custom field (Total Action Time),Custom field (Total Action time),Custom field (Total Amount),Custom field (Total Number of Phishing),Custom field (Total Number of Phishing Reported),Custom field (Total Number of Phishing Reported),Custom field (Total Response time),Custom field (Total Takedown Request),Custom field (Total Takedown Request),Custom field (Total forms),Custom field (Tracking status),Custom field (Transfer Fee Excluding Tax（送金等手数料）),Custom field (Type of Bug),Custom field (Type of Confidential data),Custom field (URL),"Custom field (URL設定(AIM,BDPA)完了日　※Offlineのみ)",Custom field (UXD Request),Custom field (Update Limits (Note)),Custom field (Updates Needed),Custom field (Urgency),Custom field (Urgency Level),Custom field (Urgency Levels),Custom field (Urgent Partner Request),Custom field (Usability),Custom field (User type),Custom field (Username),Custom field (VPN Access End Date),Custom field (VPN Access Start Date),Custom field (Vague Urgency),Custom field (Value),Custom field (Value),Custom field (Value highlights),Custom field (Vanta URL),Custom field (Vendor),Custom field (Vendor Name),Custom field (Vendor Service Disconnection Confirmed),Custom field (Verification Process),Custom field (VirusTotal Checker - Domain),Custom field (VirusTotal Checker - Domain),Custom field (VirusTotal Checker - IP Address),Custom field (VirusTotal Checker - IP Address),Custom field (VirusTotal Enrichment - Domain),Custom field (VirusTotal Enrichment - IP Address),Custom field (VirusTotal Enrichment - IP Address),Custom field (VirusTotal Enrichment - IP Address),Custom field (Vulnerability),Custom field (Website),Custom field (What environment?),Custom field (What impact is this having now?),Custom field (What impact will this have if not solved in 3-6-12 months?),Custom field (What is the app / functionality to be tested?),Custom field (What is the problem or pain point you are trying to solve?),Custom field (What is your purpose for requesting access?),Custom field (What kind of help can we provide you with SQA?),Custom field (What kind of tests can we add to SQA for you?),Custom field (When to push cashback),Custom field (Whether needs to split files),Custom field (Why do you need this change?),Custom field (Why it is relevant),Custom field (Why it is relevant),Custom field (Work Status),Custom field (Work category),Custom field (Workaround),Custom field (Workflow),Custom field (Working Country),Custom field (Xray Begin Date),Custom field (Xray End Date),Custom field (Xray Revision),Custom field ([CHART] Date of First Response),Custom field ([CHART] Time in Status),Custom field ([Security Special] OOB),Custom field (campaign page),Custom field (consumer ID list),Custom field (consumer ID list),Custom field (datadog_id),Custom field (merchant ID (Risk)),Custom field (seller/user ID list),Custom field (seller/user ID list),Custom field (seller/user ID list),Custom field (zs Block / Unblock),Custom field (zs Block / Unblock Duration),Custom field (zs Current Category),Custom field (zs Current Category _old),Custom field (zs Error Category),Custom field (zs Justification),Custom field (zs Legal / Compliance),Custom field (zs Other Details),Custom field (zs Suggested Category),Custom field (zs Target),Custom field (お名前),Custom field (お届け日 ※その他は備考に記載),Custom field (ご住所),Custom field (ご担当者メールアドレス),Custom field (アカウント停止日),Custom field (アカウント引継ぎ申請番号),Custom field (オーソリ有効期限の延長日数),Custom field (カート),Custom field (カートシステム（手動選択）),Custom field (カートシステム（自動入力）),Custom field (カードの有無 ※メッセージカードの内容は備考に記載),Custom field (キャンペーンメール配信フラグ名　※YYMMDD_部署_用途),Custom field (ジョブカンURL),Custom field (ジョブカンURL),Custom field (ジョブカンURL ※90日より大きい場合のみ),Custom field (セキュリティ申告書),Custom field (チャージ件数),Custom field (チャージ実行日),Custom field (プライバシーポリシーURL),Custom field (マニュアル訂正リストのNo),Custom field (リファンド件数),Custom field (リファンド実行日),Custom field (リーガルレビューURL ※文言変更の場合のみ),Custom field (ログイン用メールアドレス),Custom field (上司/部内/Confluence/Googleドライブ/インターネットなどでの検索結果),Custom field (予算),Custom field (事業譲渡申請の受領日),Custom field (代表者名),Custom field (仮説),Custom field (件名),Custom field (会社名),"Custom field (会社名(old, do not use))",Custom field (依頼内容),Custom field (依頼種別),Custom field (共有方法),Custom field (削除：メールアドレス),Custom field (削除：管理画面ログイン用メールアドレス),Custom field (加盟店からの質問（原文またはLink）),Custom field (加盟店名),Custom field (加盟店連絡完了日),Custom field (包括代理加盟店名),Custom field (口座名義),Custom field (口座番号),Custom field (口座種別),Custom field (問い合わせ元の加盟店名・パートナー名),Custom field (問合せ種別),Custom field (変更・解約作業完了日),Custom field (変更内容),Custom field (変更前（削除）：管理画面ログイン用メールアドレス),Custom field (変更後（追加）：管理画面ログイン用メールアドレス ※BOX共有・案内メール送付先),Custom field (契約形態),Custom field (契約条件(条件通知書の備考欄)※営業部用),Custom field (対応期日),Custom field (対象BOX URL),Custom field (対象MO),Custom field (店子情報連携ファイルURL),Custom field (延長理由),Custom field (承認条件(条件通知書の備考欄)※審査部用),Custom field (担当者),Custom field (担当者名),Custom field (支店コード),Custom field (支店名),Custom field (文言記載URL（特商法、利用ガイド、規約など）),Custom field (新規加盟店or既存加盟店),Custom field (期日),Custom field (期限),Custom field (条件通知書の送付先（メールアドレス）),Custom field (条件通知書の送付先（会社名・担当者名）),Custom field (案内メール送付先（メールアドレス）※共有先と同一の場合は不要),Custom field (案内メール送付先（担当者名）※ご担当者様宛の場合は不要),Custom field (権限 ※Paidy Admin 権限を参照),Custom field (次回調査日),Custom field (特商法ページURL),Custom field (特定商取引法５類型に該当),Custom field (理由),Custom field (用途（社長就任・オフィス移転・役職就任など）),Custom field (発送先の件数),Custom field (発送希望日（月曜日）※原則2週間前までにご依頼ください),Custom field (発送方法),Custom field (目的),Custom field (稼働状況),Custom field (管理画面ログイン用メールアドレス),Custom field (管理画面ログイン用メールアドレス ※BOX共有・案内メール送付先),Custom field (経済条件変更リストのNo),Custom field (経済条件変更日※毎月1日のみ可能),Custom field (花の種類 ※その他は備考に記載),Custom field (解約日),Custom field (計算書の送付有無),Custom field (計算書・金額計算明細書),Custom field (課題と期待される効果),Custom field (販促物の送付完了日 ※Offlineのみ),Custom field (販売方法),Custom field (質問),Custom field (追加：メールアドレス※案内メール送付先),Custom field (追加：管理画面ログイン用メールアドレス ※BOX共有・案内メール送付先),Custom field (送り主 ※その他は備考に記載),Custom field (送付が必要な理由),Custom field (送付先メールアドレス　※複数はカンマ区切り),Custom field (送付先担当者名),Custom field (送付期限),Custom field (部署・役職名),Custom field (金融機関名),Custom field (金額　※複数件は備考に記載),Custom field (金額計算明細書の作成有無),Custom field (銀行コード),Custom field (電話番号),Comment,Parent,Parent key,Parent summary,Status Category,Status Category Changed
+Run script to convert charges to N-Pay,MONEY-8399,1149249,Sub-task,In Progress,MONEY,Mega Merchants Engineering,software,Srikumar Ganesan,638802a13e79f12e57240cb5,,,NA,,Leandro Galvan,630c8f446856bdd60a9e366e,Leandro Galvan,630c8f446856bdd60a9e366e,Leandro Galvan,630c8f446856bdd60a9e366e,09/Apr/26 3:01 PM,13/Apr/26 10:02 AM,,,,0,,,anton.solovyev,Leandro Galvan,Nina Hanzlikova,,712020:dd058d4d-11a8-4224-8e2b-be7ef57fecd3,630c8f446856bdd60a9e366e,5f6d9576f0d4010070588d37,,,,,,,,,,,,,,,,,,,,,,,,,"h3. Expectations upon completion:
+Add a list of the items expected to be completed for this task to be marked as done. 
+
+* Update X client to version vA.B.C. in repo Y
+
+* Refactor this piece of code which is also touched by the above change. 
+
+----
+
+
+h3. Context:
+Why is this ticket needed? Further details that would be relevant to the person that will complete the task. For example, links to related PRs, links to documentation. 
+
+Notes:
+* Do not put findings or results of a ticket in the description, link them below in the comments.
+
+* Do not put links to Jira tickets in the description, use the link issue button",,,,,,,,AWS-Core-Production (706323744366),,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@75785b60,,,,,,,,,,,,,Addon,Automation,Component,Field,IssueType,Permission,Plugin,Project,Workflow,,,,,,,,,,,,,,,,"_Please refer to [BX Request Policy|https://paidy-portal.atlassian.net/wiki/x/AQDRr] to understand how to fill in this form._
+
+-----
+
+h5. The following must be filled in by the **_Requester_** when creating the request.
+|| *Scope* | |
+|| *Business Objective* | |
+|| *Desired Outcomes & Expected Results* | |
+|| *Desired Outputs* | |
+|| *Required Content* | |
+|| *Context and Additional Information* | |
+
+h6. Reference
+|| *As Is* || *To Be* ||
+| | |
+| | |
+
+-----
+
+h5. The following must be filled in by the **_Requester and BXVD Designer_** together.
+|| *Urgency* | |
+|| *Timeline* | |
+
+-----
+
+h5. The following must be filled in by the **_BXVD Designer_**.
+|| *Scope* | |",,false,,,,,,,,,,,,,,,,,,,,,,amazon,3 pay,OL,,,,,,,,,,,,,,,,Non Amazon,Non Amazon,Non Amazon,,,,Jeremy Turner,5cf89601955d8c0f3c8cb9a2,,,,,,,,,,,,,,Standard,,,,,,,,,,,0.0,,,,,,,,No,Internal,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No need,No Impact,,,,,,,,,,,,,,"||| *Changeset* ||| *As Is* ||| *To Be* ||| *Reason for Change* |
+||| *Dataset* | | | |
+||| *Entity* | | | |
+||| *Attribute* | | | |
+
+_Dataset: for comprehensive changes in the dataset (e.g., changes affecting more than 3 entities within the dataset) or a new dataset replacing an existing one, provide the datasheet for the new dataset._
+
+_Entity/Attribute: include the Data Dictionary identifier, if applicable; if the name(s) change, append the new name to the existing data dictionary identifier._",,,,,,,,,,,,,,,,Cross domain dependencies,No,,,,,,,"h1. Background 
+
+・// Any relevant information on the context behind the ticket
+
+h1. Definition of done
+
+・// What has to be done for the ticket to be considered done. 
+
+h1. Technical Details (if applicable)
+
+・// Any relevant supporting technical information
+
+h1. External QA strategy (if applicable)
+
+・// What has to be done by a QA representative to verify this change
+
+h1. Notes (if applicable)
+
+・// Questions, references to previous works, etc.","h1. Summary
+
+・
+
+h1. Technical Overview
+
+・
+
+h1. QA/Testing
+
+・
+","【新規加盟店or既存加盟店】
+
+
+
+【問い合わせ元の加盟店名・パートナー名】
+
+
+
+【カート】
+
+
+
+【加盟店からの質問（原文またはLink）】
+
+
+
+【聞きたいポイント・仮説・調査結果等】
+
+
+",,,,,,,,,,,{},,,,,,,,,,,,,,,,,,,services-01,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,None,"If you proceed, this Change Request will be abandoned. Please provide an explanation in the comment below","If you proceed, this Change Request will be marked as Defective. Please add the reference to the Jira ticket explaining the defect introduced by this Change Request.","If you proceed, this Change Request will be marked as Non Compliant. Please provide an explanation in the comment below",,,,"h6.予算・BC
+|| *想定予算（弊社負担）* | |
+|| *Business Case作成（Y / N）　＋URL* | |
+|| *承認状況* | |
+
+h6. キャンペーン情報
+|| *加盟店名 or 合同キャンペーンの場合はリスト提示* | |
+|| *CPタイトル* | |
+|| *CP実施期間* | |
+
+
+h6. 加盟店情報
+|| *サイト名* | |
+|| *遷移先のURL* | |
+|| *対応分割回数（1 / 3 / 6 / 12）* | |
+|| *補足事項* | |
+
+h6. キャンペーン条件
+|| *還元方法（ペイディCB）* | |
+|| *還元率 / 還元額* | |
+|| *対象ユーザー（新規 / 既存 / 指定）* | |
+|| *対象商品・条件（全商品 / 商品指定 / 金額条件* | |
+|| *CB上限金額* | |
+|| *CB付与タイミング* | |
+
+h6. 露出・クリエイティブ
+|| *バナー（弊社 / 加盟店）加盟店において必要なバナーはサイズも記載* | |
+|| *LP作成（加盟店 / 弊社テンプレ）* | |
+|| *オウンドメディア利用有無（メルマガ / X / WEB / アプリ）* | |
+|| *入稿期限（加盟店側への提出日）* | |",,,,,,,,,Not a Master Ticket,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dave Kobayashi,John Ghanotakis,6371a9d53c26ca7fa0d0325b,5e587cab4befbd0c96ca533e,,,,,,,,,,,Bank Transfer (Ariba),,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1|i2x9lz:,,,,,,,,,,,,Maintenance,,,Domestic（国内送金）,,,,,,,,,,,,"*Background*
+_<Provide context by stating the current situation to explain why the request was raised>_
+\\
+\\
+----
+*Objective*
+_<Describe the goals of the request by stating what we want to accomplish>_
+\\
+\\
+----
+*Business Logic*
+_<Provide details on the business flow, its functionality and behavior>_
+\\
+\\
+----
+*Dependencies*
+_<Provide information on any functional and component dependencies on the request>_
+\\
+\\
+----
+*Acceptance Criteria*
+_<Describe the set of conditions required to be met in order for the deliverables to be accepted>_
+\\
+\\",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"{panel} For Block List Requests, list the data points to blacklist {panel}
+
+{panel} For Update Limits Requests, please make sure you update policies in the Github repo: https://github.com/paidy/risk-policy {panel}
+
+----",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Other,,,Monthly,Next business Day,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,10.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,500,,,,,"_Please refer to [UI/UX Request Policy|https://paidy-portal.atlassian.net/wiki/x/Z4HGqw] to understand how to fill in this form._
+-----
+h5. The following must be filled in by the **_Requester_** when creating the request.
+||| *Problem Statement* | |
+||| *Business Strategy* | |
+||| *Business Value* | |
+
+-----
+h5. The following must be filled in by the **_Requester and UX Designer_** together.
+||| *User Story* | |
+||| *Technical Assessment* | |
+||| *Risk Assessment* | |
+||| *Timeline* | |
+
+-----
+h5. The following must be filled in by the **_UX Designer_**.
+||| *Scope* | |
+||| *UX Segment* | |",{panel:BGColor=#FFA233}*Please make sure you update policies in the Github repo - https://github.com/paidy/risk-policy*{panel},,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1149240,MONEY-8395,Convert failed charges to N-Pay,In Progress,13/Apr/26 10:02 AM
+Add Amazon charge ids to AllowPostCaptureConversionAmazonPayments,MONEY-8397,1149245,Sub-task,Needs Deploy,MONEY,Mega Merchants Engineering,software,Srikumar Ganesan,638802a13e79f12e57240cb5,,,NA,,Leandro Galvan,630c8f446856bdd60a9e366e,Leandro Galvan,630c8f446856bdd60a9e366e,Leandro Galvan,630c8f446856bdd60a9e366e,09/Apr/26 2:57 PM,13/Apr/26 2:17 PM,,,,0,,,anton.solovyev,Leandro Galvan,Nina Hanzlikova,,712020:dd058d4d-11a8-4224-8e2b-be7ef57fecd3,630c8f446856bdd60a9e366e,5f6d9576f0d4010070588d37,,,,,,,,,,,,,,,MCP-27870,,,,,,,,,,"h3. Expectations upon completion:
+Add a list of the items expected to be completed for this task to be marked as done. 
+
+* Update X client to version vA.B.C. in repo Y
+
+* Refactor this piece of code which is also touched by the above change. 
+
+----
+
+
+h3. Context:
+Why is this ticket needed? Further details that would be relevant to the person that will complete the task. For example, links to related PRs, links to documentation. 
+
+Notes:
+* Do not put findings or results of a ticket in the description, link them below in the comments.
+
+* Do not put links to Jira tickets in the description, use the link issue button",,,,,,,,AWS-Core-Production (706323744366),,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@11b3fc40,,,,,,,,,,,,,Addon,Automation,Component,Field,IssueType,Permission,Plugin,Project,Workflow,,,,,,,,,,,,,,,,"_Please refer to [BX Request Policy|https://paidy-portal.atlassian.net/wiki/x/AQDRr] to understand how to fill in this form._
+
+-----
+
+h5. The following must be filled in by the **_Requester_** when creating the request.
+|| *Scope* | |
+|| *Business Objective* | |
+|| *Desired Outcomes & Expected Results* | |
+|| *Desired Outputs* | |
+|| *Required Content* | |
+|| *Context and Additional Information* | |
+
+h6. Reference
+|| *As Is* || *To Be* ||
+| | |
+| | |
+
+-----
+
+h5. The following must be filled in by the **_Requester and BXVD Designer_** together.
+|| *Urgency* | |
+|| *Timeline* | |
+
+-----
+
+h5. The following must be filled in by the **_BXVD Designer_**.
+|| *Scope* | |",,false,,,,,,,,,,,,,,,,,,,,,,amazon,3 pay,OL,,,,,,,,,,,,,,,,Non Amazon,Non Amazon,Non Amazon,,,,Jeremy Turner,5cf89601955d8c0f3c8cb9a2,,,,,,,,,,,,,,Standard,,,,,,,,,,,0.0,,,,,,,,No,Internal,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No need,No Impact,,,,,,,,,,,,,,"||| *Changeset* ||| *As Is* ||| *To Be* ||| *Reason for Change* |
+||| *Dataset* | | | |
+||| *Entity* | | | |
+||| *Attribute* | | | |
+
+_Dataset: for comprehensive changes in the dataset (e.g., changes affecting more than 3 entities within the dataset) or a new dataset replacing an existing one, provide the datasheet for the new dataset._
+
+_Entity/Attribute: include the Data Dictionary identifier, if applicable; if the name(s) change, append the new name to the existing data dictionary identifier._",,,,,,,,,,,,,,,,Cross domain dependencies,No,,,,,,,"h1. Background 
+
+・// Any relevant information on the context behind the ticket
+
+h1. Definition of done
+
+・// What has to be done for the ticket to be considered done. 
+
+h1. Technical Details (if applicable)
+
+・// Any relevant supporting technical information
+
+h1. External QA strategy (if applicable)
+
+・// What has to be done by a QA representative to verify this change
+
+h1. Notes (if applicable)
+
+・// Questions, references to previous works, etc.","h1. Summary
+
+・
+
+h1. Technical Overview
+
+・
+
+h1. QA/Testing
+
+・
+","【新規加盟店or既存加盟店】
+
+
+
+【問い合わせ元の加盟店名・パートナー名】
+
+
+
+【カート】
+
+
+
+【加盟店からの質問（原文またはLink）】
+
+
+
+【聞きたいポイント・仮説・調査結果等】
+
+
+",,,,,,,,,,,"{pullrequest={dataType=pullrequest, state=MERGED, stateCount=1}, json={""cachedValue"":{""errors"":[],""summary"":{""pullrequest"":{""overall"":{""count"":1,""lastUpdated"":""2026-04-13T09:59:26.000+0900"",""stateCount"":1,""state"":""MERGED"",""dataType"":""pullrequest"",""open"":false},""byInstanceType"":{""GitHub"":{""count"":1,""name"":""GitHub""}}}}},""isStale"":true}}",,,,,,,,,,,,,,,,,,,services-01,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,None,"If you proceed, this Change Request will be abandoned. Please provide an explanation in the comment below","If you proceed, this Change Request will be marked as Defective. Please add the reference to the Jira ticket explaining the defect introduced by this Change Request.","If you proceed, this Change Request will be marked as Non Compliant. Please provide an explanation in the comment below",,,,"h6.予算・BC
+|| *想定予算（弊社負担）* | |
+|| *Business Case作成（Y / N）　＋URL* | |
+|| *承認状況* | |
+
+h6. キャンペーン情報
+|| *加盟店名 or 合同キャンペーンの場合はリスト提示* | |
+|| *CPタイトル* | |
+|| *CP実施期間* | |
+
+
+h6. 加盟店情報
+|| *サイト名* | |
+|| *遷移先のURL* | |
+|| *対応分割回数（1 / 3 / 6 / 12）* | |
+|| *補足事項* | |
+
+h6. キャンペーン条件
+|| *還元方法（ペイディCB）* | |
+|| *還元率 / 還元額* | |
+|| *対象ユーザー（新規 / 既存 / 指定）* | |
+|| *対象商品・条件（全商品 / 商品指定 / 金額条件* | |
+|| *CB上限金額* | |
+|| *CB付与タイミング* | |
+
+h6. 露出・クリエイティブ
+|| *バナー（弊社 / 加盟店）加盟店において必要なバナーはサイズも記載* | |
+|| *LP作成（加盟店 / 弊社テンプレ）* | |
+|| *オウンドメディア利用有無（メルマガ / X / WEB / アプリ）* | |
+|| *入稿期限（加盟店側への提出日）* | |",,,,,,,,,Not a Master Ticket,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dave Kobayashi,John Ghanotakis,6371a9d53c26ca7fa0d0325b,5e587cab4befbd0c96ca533e,,,,,,,,,,,Bank Transfer (Ariba),,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1|i2x9lj:,,,,,,,,,,,,Maintenance,,,Domestic（国内送金）,,,,,,,,,,,,"*Background*
+_<Provide context by stating the current situation to explain why the request was raised>_
+\\
+\\
+----
+*Objective*
+_<Describe the goals of the request by stating what we want to accomplish>_
+\\
+\\
+----
+*Business Logic*
+_<Provide details on the business flow, its functionality and behavior>_
+\\
+\\
+----
+*Dependencies*
+_<Provide information on any functional and component dependencies on the request>_
+\\
+\\
+----
+*Acceptance Criteria*
+_<Describe the set of conditions required to be met in order for the deliverables to be accepted>_
+\\
+\\",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"{panel} For Block List Requests, list the data points to blacklist {panel}
+
+{panel} For Update Limits Requests, please make sure you update policies in the Github repo: https://github.com/paidy/risk-policy {panel}
+
+----",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Other,,,Monthly,Next business Day,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,10.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,500,,,,,"_Please refer to [UI/UX Request Policy|https://paidy-portal.atlassian.net/wiki/x/Z4HGqw] to understand how to fill in this form._
+-----
+h5. The following must be filled in by the **_Requester_** when creating the request.
+||| *Problem Statement* | |
+||| *Business Strategy* | |
+||| *Business Value* | |
+
+-----
+h5. The following must be filled in by the **_Requester and UX Designer_** together.
+||| *User Story* | |
+||| *Technical Assessment* | |
+||| *Risk Assessment* | |
+||| *Timeline* | |
+
+-----
+h5. The following must be filled in by the **_UX Designer_**.
+||| *Scope* | |
+||| *UX Segment* | |",{panel:BGColor=#FFA233}*Please make sure you update policies in the Github repo - https://github.com/paidy/risk-policy*{panel},,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1149240,MONEY-8395,Convert failed charges to N-Pay,In Progress,10/Apr/26 5:27 PM
+Add all charge ids to exempted chargesExemptFromPushedAtCheck,MONEY-8396,1149243,Sub-task,Needs Deploy,MONEY,Mega Merchants Engineering,software,Srikumar Ganesan,638802a13e79f12e57240cb5,,,NA,,Leandro Galvan,630c8f446856bdd60a9e366e,Leandro Galvan,630c8f446856bdd60a9e366e,Leandro Galvan,630c8f446856bdd60a9e366e,09/Apr/26 2:56 PM,13/Apr/26 2:17 PM,,,,0,,,anton.solovyev,Leandro Galvan,Nina Hanzlikova,,712020:dd058d4d-11a8-4224-8e2b-be7ef57fecd3,630c8f446856bdd60a9e366e,5f6d9576f0d4010070588d37,,,,,,,,,,,,,,,MCP-27870,,,,,,,,,,"h3. Expectations upon completion:
+Add a list of the items expected to be completed for this task to be marked as done. 
+
+* Update X client to version vA.B.C. in repo Y
+
+* Refactor this piece of code which is also touched by the above change. 
+
+----
+
+
+h3. Context:
+Why is this ticket needed? Further details that would be relevant to the person that will complete the task. For example, links to related PRs, links to documentation. 
+
+Notes:
+* Do not put findings or results of a ticket in the description, link them below in the comments.
+
+* Do not put links to Jira tickets in the description, use the link issue button",,,,,,,,AWS-Core-Production (706323744366),,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@6293f313,,,,,,,,,,,,,Addon,Automation,Component,Field,IssueType,Permission,Plugin,Project,Workflow,,,,,,,,,,,,,,,,"_Please refer to [BX Request Policy|https://paidy-portal.atlassian.net/wiki/x/AQDRr] to understand how to fill in this form._
+
+-----
+
+h5. The following must be filled in by the **_Requester_** when creating the request.
+|| *Scope* | |
+|| *Business Objective* | |
+|| *Desired Outcomes & Expected Results* | |
+|| *Desired Outputs* | |
+|| *Required Content* | |
+|| *Context and Additional Information* | |
+
+h6. Reference
+|| *As Is* || *To Be* ||
+| | |
+| | |
+
+-----
+
+h5. The following must be filled in by the **_Requester and BXVD Designer_** together.
+|| *Urgency* | |
+|| *Timeline* | |
+
+-----
+
+h5. The following must be filled in by the **_BXVD Designer_**.
+|| *Scope* | |",,false,,,,,,,,,,,,,,,,,,,,,,amazon,3 pay,OL,,,,,,,,,,,,,,,,Non Amazon,Non Amazon,Non Amazon,,,,Jeremy Turner,5cf89601955d8c0f3c8cb9a2,,,,,,,,,,,,,,Standard,,,,,,,,,,,0.0,,,,,,,,No,Internal,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No need,No Impact,,,,,,,,,,,,,,"||| *Changeset* ||| *As Is* ||| *To Be* ||| *Reason for Change* |
+||| *Dataset* | | | |
+||| *Entity* | | | |
+||| *Attribute* | | | |
+
+_Dataset: for comprehensive changes in the dataset (e.g., changes affecting more than 3 entities within the dataset) or a new dataset replacing an existing one, provide the datasheet for the new dataset._
+
+_Entity/Attribute: include the Data Dictionary identifier, if applicable; if the name(s) change, append the new name to the existing data dictionary identifier._",,,,,,,,,,,,,,,,Cross domain dependencies,No,,,,,,,"h1. Background 
+
+・// Any relevant information on the context behind the ticket
+
+h1. Definition of done
+
+・// What has to be done for the ticket to be considered done. 
+
+h1. Technical Details (if applicable)
+
+・// Any relevant supporting technical information
+
+h1. External QA strategy (if applicable)
+
+・// What has to be done by a QA representative to verify this change
+
+h1. Notes (if applicable)
+
+・// Questions, references to previous works, etc.","h1. Summary
+
+・
+
+h1. Technical Overview
+
+・
+
+h1. QA/Testing
+
+・
+","【新規加盟店or既存加盟店】
+
+
+
+【問い合わせ元の加盟店名・パートナー名】
+
+
+
+【カート】
+
+
+
+【加盟店からの質問（原文またはLink）】
+
+
+
+【聞きたいポイント・仮説・調査結果等】
+
+
+",,,,,,,,,,,"{pullrequest={dataType=pullrequest, state=MERGED, stateCount=1}, json={""cachedValue"":{""errors"":[],""summary"":{""pullrequest"":{""overall"":{""count"":1,""lastUpdated"":""2026-04-13T09:48:04.000+0900"",""stateCount"":1,""state"":""MERGED"",""dataType"":""pullrequest"",""open"":false},""byInstanceType"":{""GitHub"":{""count"":1,""name"":""GitHub""}}}}},""isStale"":true}}",,,,,,,,,,,,,,,,,,,services-01,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,None,"If you proceed, this Change Request will be abandoned. Please provide an explanation in the comment below","If you proceed, this Change Request will be marked as Defective. Please add the reference to the Jira ticket explaining the defect introduced by this Change Request.","If you proceed, this Change Request will be marked as Non Compliant. Please provide an explanation in the comment below",,,,"h6.予算・BC
+|| *想定予算（弊社負担）* | |
+|| *Business Case作成（Y / N）　＋URL* | |
+|| *承認状況* | |
+
+h6. キャンペーン情報
+|| *加盟店名 or 合同キャンペーンの場合はリスト提示* | |
+|| *CPタイトル* | |
+|| *CP実施期間* | |
+
+
+h6. 加盟店情報
+|| *サイト名* | |
+|| *遷移先のURL* | |
+|| *対応分割回数（1 / 3 / 6 / 12）* | |
+|| *補足事項* | |
+
+h6. キャンペーン条件
+|| *還元方法（ペイディCB）* | |
+|| *還元率 / 還元額* | |
+|| *対象ユーザー（新規 / 既存 / 指定）* | |
+|| *対象商品・条件（全商品 / 商品指定 / 金額条件* | |
+|| *CB上限金額* | |
+|| *CB付与タイミング* | |
+
+h6. 露出・クリエイティブ
+|| *バナー（弊社 / 加盟店）加盟店において必要なバナーはサイズも記載* | |
+|| *LP作成（加盟店 / 弊社テンプレ）* | |
+|| *オウンドメディア利用有無（メルマガ / X / WEB / アプリ）* | |
+|| *入稿期限（加盟店側への提出日）* | |",,,,,,,,,Not a Master Ticket,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dave Kobayashi,John Ghanotakis,6371a9d53c26ca7fa0d0325b,5e587cab4befbd0c96ca533e,,,,,,,,,,,Bank Transfer (Ariba),,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1|i2x9lb:,,,,,,,,,,,,Maintenance,,,Domestic（国内送金）,,,,,,,,,,,,"*Background*
+_<Provide context by stating the current situation to explain why the request was raised>_
+\\
+\\
+----
+*Objective*
+_<Describe the goals of the request by stating what we want to accomplish>_
+\\
+\\
+----
+*Business Logic*
+_<Provide details on the business flow, its functionality and behavior>_
+\\
+\\
+----
+*Dependencies*
+_<Provide information on any functional and component dependencies on the request>_
+\\
+\\
+----
+*Acceptance Criteria*
+_<Describe the set of conditions required to be met in order for the deliverables to be accepted>_
+\\
+\\",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"{panel} For Block List Requests, list the data points to blacklist {panel}
+
+{panel} For Update Limits Requests, please make sure you update policies in the Github repo: https://github.com/paidy/risk-policy {panel}
+
+----",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Other,,,Monthly,Next business Day,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,10.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,500,,,,,"_Please refer to [UI/UX Request Policy|https://paidy-portal.atlassian.net/wiki/x/Z4HGqw] to understand how to fill in this form._
+-----
+h5. The following must be filled in by the **_Requester_** when creating the request.
+||| *Problem Statement* | |
+||| *Business Strategy* | |
+||| *Business Value* | |
+
+-----
+h5. The following must be filled in by the **_Requester and UX Designer_** together.
+||| *User Story* | |
+||| *Technical Assessment* | |
+||| *Risk Assessment* | |
+||| *Timeline* | |
+
+-----
+h5. The following must be filled in by the **_UX Designer_**.
+||| *Scope* | |
+||| *UX Segment* | |",{panel:BGColor=#FFA233}*Please make sure you update policies in the Github repo - https://github.com/paidy/risk-policy*{panel},,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1149240,MONEY-8395,Convert failed charges to N-Pay,In Progress,10/Apr/26 6:10 PM
+Convert failed charges to N-Pay,MONEY-8395,1149240,Task,In Progress,MONEY,Mega Merchants Engineering,software,Srikumar Ganesan,638802a13e79f12e57240cb5,,,NA,,Leandro Galvan,630c8f446856bdd60a9e366e,Leandro Galvan,630c8f446856bdd60a9e366e,Leandro Galvan,630c8f446856bdd60a9e366e,09/Apr/26 2:52 PM,13/Apr/26 10:02 AM,13/Apr/26 2:00 PM,,,0,"Incident channel: [https://exco.slack.com/archives/C0AR1CCGAKB|https://exco.slack.com/archives/C0AR1CCGAKB|smart-link] 
+
+Incident data: [https://docs.google.com/spreadsheets/d/1fS7P6MAx0c2QwYggbjhBGrUUtFmIepezMl96mggccAM/edit?usp=sharing|https://docs.google.com/spreadsheets/d/1fS7P6MAx0c2QwYggbjhBGrUUtFmIepezMl96mggccAM/edit?usp=sharing|smart-link] ",,anton.solovyev,Leandro Galvan,Nina Hanzlikova,,712020:dd058d4d-11a8-4224-8e2b-be7ef57fecd3,630c8f446856bdd60a9e366e,5f6d9576f0d4010070588d37,,,,,,,,,,,,,,,,,,,,,,,,,"h3. Expectations upon completion:
+Add a list of the items expected to be completed for this task to be marked as done. 
+
+* Update X client to version vA.B.C. in repo Y
+
+* Refactor this piece of code which is also touched by the above change. 
+
+----
+
+
+h3. Context:
+Why is this ticket needed? Further details that would be relevant to the person that will complete the task. For example, links to related PRs, links to documentation. 
+
+Notes:
+* Do not put findings or results of a ticket in the description, link them below in the comments.
+
+* Do not put links to Jira tickets in the description, use the link issue button",,,,,,,,AWS-Core-Production (706323744366),,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@3a345a67,,,,,,,,,,,,,Addon,Automation,Component,Field,IssueType,Permission,Plugin,Project,Workflow,,,,,,,,,,,,,,,,"_Please refer to [BX Request Policy|https://paidy-portal.atlassian.net/wiki/x/AQDRr] to understand how to fill in this form._
+
+-----
+
+h5. The following must be filled in by the **_Requester_** when creating the request.
+|| *Scope* | |
+|| *Business Objective* | |
+|| *Desired Outcomes & Expected Results* | |
+|| *Desired Outputs* | |
+|| *Required Content* | |
+|| *Context and Additional Information* | |
+
+h6. Reference
+|| *As Is* || *To Be* ||
+| | |
+| | |
+
+-----
+
+h5. The following must be filled in by the **_Requester and BXVD Designer_** together.
+|| *Urgency* | |
+|| *Timeline* | |
+
+-----
+
+h5. The following must be filled in by the **_BXVD Designer_**.
+|| *Scope* | |",,false,,,,,,,,,,,,,,,,,,,,,,amazon,3 pay,OL,,,,,,,,,,,,,,,,Non Amazon,Non Amazon,Non Amazon,,,,Jeremy Turner,5cf89601955d8c0f3c8cb9a2,,,,,,,,,,,,,,Standard,,,,,,,,,,,0.0,,,,,,,,No,Internal,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No need,No Impact,,,,,,,,,,,,,,"||| *Changeset* ||| *As Is* ||| *To Be* ||| *Reason for Change* |
+||| *Dataset* | | | |
+||| *Entity* | | | |
+||| *Attribute* | | | |
+
+_Dataset: for comprehensive changes in the dataset (e.g., changes affecting more than 3 entities within the dataset) or a new dataset replacing an existing one, provide the datasheet for the new dataset._
+
+_Entity/Attribute: include the Data Dictionary identifier, if applicable; if the name(s) change, append the new name to the existing data dictionary identifier._",,,,,,,,,,,,,,,,Cross domain dependencies,No,,,,,,,"h1. Background 
+
+・// Any relevant information on the context behind the ticket
+
+h1. Definition of done
+
+・// What has to be done for the ticket to be considered done. 
+
+h1. Technical Details (if applicable)
+
+・// Any relevant supporting technical information
+
+h1. External QA strategy (if applicable)
+
+・// What has to be done by a QA representative to verify this change
+
+h1. Notes (if applicable)
+
+・// Questions, references to previous works, etc.","h1. Summary
+
+・
+
+h1. Technical Overview
+
+・
+
+h1. QA/Testing
+
+・
+","【新規加盟店or既存加盟店】
+
+
+
+【問い合わせ元の加盟店名・パートナー名】
+
+
+
+【カート】
+
+
+
+【加盟店からの質問（原文またはLink）】
+
+
+
+【聞きたいポイント・仮説・調査結果等】
+
+
+",,,,,,,,,,,"{pullrequest={dataType=pullrequest, state=MERGED, stateCount=2}, json={""cachedValue"":{""errors"":[],""summary"":{""pullrequest"":{""overall"":{""count"":2,""lastUpdated"":""2026-04-10T13:40:34.000+0900"",""stateCount"":2,""state"":""MERGED"",""dataType"":""pullrequest"",""open"":false},""byInstanceType"":{""GitHub"":{""count"":2,""name"":""GitHub""}}}}},""isStale"":true}}",,,,,,,,,,,,,,,,,,,services-01,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,None,"If you proceed, this Change Request will be abandoned. Please provide an explanation in the comment below","If you proceed, this Change Request will be marked as Defective. Please add the reference to the Jira ticket explaining the defect introduced by this Change Request.","If you proceed, this Change Request will be marked as Non Compliant. Please provide an explanation in the comment below",,,,"h6.予算・BC
+|| *想定予算（弊社負担）* | |
+|| *Business Case作成（Y / N）　＋URL* | |
+|| *承認状況* | |
+
+h6. キャンペーン情報
+|| *加盟店名 or 合同キャンペーンの場合はリスト提示* | |
+|| *CPタイトル* | |
+|| *CP実施期間* | |
+
+
+h6. 加盟店情報
+|| *サイト名* | |
+|| *遷移先のURL* | |
+|| *対応分割回数（1 / 3 / 6 / 12）* | |
+|| *補足事項* | |
+
+h6. キャンペーン条件
+|| *還元方法（ペイディCB）* | |
+|| *還元率 / 還元額* | |
+|| *対象ユーザー（新規 / 既存 / 指定）* | |
+|| *対象商品・条件（全商品 / 商品指定 / 金額条件* | |
+|| *CB上限金額* | |
+|| *CB付与タイミング* | |
+
+h6. 露出・クリエイティブ
+|| *バナー（弊社 / 加盟店）加盟店において必要なバナーはサイズも記載* | |
+|| *LP作成（加盟店 / 弊社テンプレ）* | |
+|| *オウンドメディア利用有無（メルマガ / X / WEB / アプリ）* | |
+|| *入稿期限（加盟店側への提出日）* | |",,,,,,,,,Not a Master Ticket,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dave Kobayashi,John Ghanotakis,6371a9d53c26ca7fa0d0325b,5e587cab4befbd0c96ca533e,,,,,,,,,,,Bank Transfer (Ariba),,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1|i2x9kv:,,,,,,,,,,,,Maintenance,,,Domestic（国内送金）,,,,,,,,,,,,"*Background*
+_<Provide context by stating the current situation to explain why the request was raised>_
+\\
+\\
+----
+*Objective*
+_<Describe the goals of the request by stating what we want to accomplish>_
+\\
+\\
+----
+*Business Logic*
+_<Provide details on the business flow, its functionality and behavior>_
+\\
+\\
+----
+*Dependencies*
+_<Provide information on any functional and component dependencies on the request>_
+\\
+\\
+----
+*Acceptance Criteria*
+_<Describe the set of conditions required to be met in order for the deliverables to be accepted>_
+\\
+\\",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"{panel} For Block List Requests, list the data points to blacklist {panel}
+
+{panel} For Update Limits Requests, please make sure you update policies in the Github repo: https://github.com/paidy/risk-policy {panel}
+
+----",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Other,,,Monthly,Next business Day,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,10.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,500,,,,,"_Please refer to [UI/UX Request Policy|https://paidy-portal.atlassian.net/wiki/x/Z4HGqw] to understand how to fill in this form._
+-----
+h5. The following must be filled in by the **_Requester_** when creating the request.
+||| *Problem Statement* | |
+||| *Business Strategy* | |
+||| *Business Value* | |
+
+-----
+h5. The following must be filled in by the **_Requester and UX Designer_** together.
+||| *User Story* | |
+||| *Technical Assessment* | |
+||| *Risk Assessment* | |
+||| *Timeline* | |
+
+-----
+h5. The following must be filled in by the **_UX Designer_**.
+||| *Scope* | |
+||| *UX Segment* | |",{panel:BGColor=#FFA233}*Please make sure you update policies in the Github repo - https://github.com/paidy/risk-policy*{panel},,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,In Progress,09/Apr/26 2:52 PM
+[0.59 → 0.98] Recover tag writer in case of corrupted data (specific case),MONEY-8394,1149215,Sub-task,NEEDS REVIEW,MONEY,Mega Merchants Engineering,software,Srikumar Ganesan,638802a13e79f12e57240cb5,,,NA,,anton.solovyev,712020:dd058d4d-11a8-4224-8e2b-be7ef57fecd3,anton.solovyev,712020:dd058d4d-11a8-4224-8e2b-be7ef57fecd3,anton.solovyev,712020:dd058d4d-11a8-4224-8e2b-be7ef57fecd3,09/Apr/26 2:38 PM,13/Apr/26 10:59 AM,,,,0,[https://paidy-portal.atlassian.net/wiki/spaces/PAYENG/pages/4715839509/0.59+-+0.98+RC1#Production-release|https://paidy-portal.atlassian.net/wiki/spaces/PAYENG/pages/4715839509/0.59+-+0.98+RC1#Production-release|smart-link] ,,anton.solovyev,Leandro Galvan,Nina Hanzlikova,,712020:dd058d4d-11a8-4224-8e2b-be7ef57fecd3,630c8f446856bdd60a9e366e,5f6d9576f0d4010070588d37,,,,,,,,,,,,,,,,,,,,,,,,,"h3. Expectations upon completion:
+Add a list of the items expected to be completed for this task to be marked as done. 
+
+* Update X client to version vA.B.C. in repo Y
+
+* Refactor this piece of code which is also touched by the above change. 
+
+----
+
+
+h3. Context:
+Why is this ticket needed? Further details that would be relevant to the person that will complete the task. For example, links to related PRs, links to documentation. 
+
+Notes:
+* Do not put findings or results of a ticket in the description, link them below in the comments.
+
+* Do not put links to Jira tickets in the description, use the link issue button",,,,,,,,AWS-Core-Production (706323744366),,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@7ef768bd,,,,,,,,,,,,,Addon,Automation,Component,Field,IssueType,Permission,Plugin,Project,Workflow,,,,,,,,,,,,,,,,"_Please refer to [BX Request Policy|https://paidy-portal.atlassian.net/wiki/x/AQDRr] to understand how to fill in this form._
+
+-----
+
+h5. The following must be filled in by the **_Requester_** when creating the request.
+|| *Scope* | |
+|| *Business Objective* | |
+|| *Desired Outcomes & Expected Results* | |
+|| *Desired Outputs* | |
+|| *Required Content* | |
+|| *Context and Additional Information* | |
+
+h6. Reference
+|| *As Is* || *To Be* ||
+| | |
+| | |
+
+-----
+
+h5. The following must be filled in by the **_Requester and BXVD Designer_** together.
+|| *Urgency* | |
+|| *Timeline* | |
+
+-----
+
+h5. The following must be filled in by the **_BXVD Designer_**.
+|| *Scope* | |",,false,,,,,,,,,,,,,,,,,,,,,,amazon,3 pay,OL,,,,,,,,,,,,,,,,Non Amazon,Non Amazon,Non Amazon,,,,Jeremy Turner,5cf89601955d8c0f3c8cb9a2,,,,,,,,,,,,,,Standard,,,,,,,,,,,0.0,,,,,,,,No,Internal,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No need,No Impact,,,,,,,,,,,,,,"||| *Changeset* ||| *As Is* ||| *To Be* ||| *Reason for Change* |
+||| *Dataset* | | | |
+||| *Entity* | | | |
+||| *Attribute* | | | |
+
+_Dataset: for comprehensive changes in the dataset (e.g., changes affecting more than 3 entities within the dataset) or a new dataset replacing an existing one, provide the datasheet for the new dataset._
+
+_Entity/Attribute: include the Data Dictionary identifier, if applicable; if the name(s) change, append the new name to the existing data dictionary identifier._",,,,,,,,,,,,,,,,Cross domain dependencies,No,,,,,,,"h1. Background 
+
+・// Any relevant information on the context behind the ticket
+
+h1. Definition of done
+
+・// What has to be done for the ticket to be considered done. 
+
+h1. Technical Details (if applicable)
+
+・// Any relevant supporting technical information
+
+h1. External QA strategy (if applicable)
+
+・// What has to be done by a QA representative to verify this change
+
+h1. Notes (if applicable)
+
+・// Questions, references to previous works, etc.","h1. Summary
+
+・
+
+h1. Technical Overview
+
+・
+
+h1. QA/Testing
+
+・
+","【新規加盟店or既存加盟店】
+
+
+
+【問い合わせ元の加盟店名・パートナー名】
+
+
+
+【カート】
+
+
+
+【加盟店からの質問（原文またはLink）】
+
+
+
+【聞きたいポイント・仮説・調査結果等】
+
+
+",,,,,,,,,,,"{pullrequest={dataType=pullrequest, state=OPEN, stateCount=1}, json={""cachedValue"":{""errors"":[],""summary"":{""pullrequest"":{""overall"":{""count"":1,""lastUpdated"":""2026-04-10T18:26:44.000+0900"",""stateCount"":1,""state"":""OPEN"",""dataType"":""pullrequest"",""open"":true},""byInstanceType"":{""GitHub"":{""count"":1,""name"":""GitHub""}}}}},""isStale"":true}}",,,,,,,,,,,,,,,,,,,services-01,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,None,"If you proceed, this Change Request will be abandoned. Please provide an explanation in the comment below","If you proceed, this Change Request will be marked as Defective. Please add the reference to the Jira ticket explaining the defect introduced by this Change Request.","If you proceed, this Change Request will be marked as Non Compliant. Please provide an explanation in the comment below",,,,"h6.予算・BC
+|| *想定予算（弊社負担）* | |
+|| *Business Case作成（Y / N）　＋URL* | |
+|| *承認状況* | |
+
+h6. キャンペーン情報
+|| *加盟店名 or 合同キャンペーンの場合はリスト提示* | |
+|| *CPタイトル* | |
+|| *CP実施期間* | |
+
+
+h6. 加盟店情報
+|| *サイト名* | |
+|| *遷移先のURL* | |
+|| *対応分割回数（1 / 3 / 6 / 12）* | |
+|| *補足事項* | |
+
+h6. キャンペーン条件
+|| *還元方法（ペイディCB）* | |
+|| *還元率 / 還元額* | |
+|| *対象ユーザー（新規 / 既存 / 指定）* | |
+|| *対象商品・条件（全商品 / 商品指定 / 金額条件* | |
+|| *CB上限金額* | |
+|| *CB付与タイミング* | |
+
+h6. 露出・クリエイティブ
+|| *バナー（弊社 / 加盟店）加盟店において必要なバナーはサイズも記載* | |
+|| *LP作成（加盟店 / 弊社テンプレ）* | |
+|| *オウンドメディア利用有無（メルマガ / X / WEB / アプリ）* | |
+|| *入稿期限（加盟店側への提出日）* | |",,,,,,,,,Not a Master Ticket,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dave Kobayashi,John Ghanotakis,6371a9d53c26ca7fa0d0325b,5e587cab4befbd0c96ca533e,,,,,,,,,,,Bank Transfer (Ariba),,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1|i1qha6:r,,,,,,,,,,,,Maintenance,,,Domestic（国内送金）,,,,,,,,,,,,"*Background*
+_<Provide context by stating the current situation to explain why the request was raised>_
+\\
+\\
+----
+*Objective*
+_<Describe the goals of the request by stating what we want to accomplish>_
+\\
+\\
+----
+*Business Logic*
+_<Provide details on the business flow, its functionality and behavior>_
+\\
+\\
+----
+*Dependencies*
+_<Provide information on any functional and component dependencies on the request>_
+\\
+\\
+----
+*Acceptance Criteria*
+_<Describe the set of conditions required to be met in order for the deliverables to be accepted>_
+\\
+\\",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"{panel} For Block List Requests, list the data points to blacklist {panel}
+
+{panel} For Update Limits Requests, please make sure you update policies in the Github repo: https://github.com/paidy/risk-policy {panel}
+
+----",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Other,,,Monthly,Next business Day,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,10.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,500,,,,,"_Please refer to [UI/UX Request Policy|https://paidy-portal.atlassian.net/wiki/x/Z4HGqw] to understand how to fill in this form._
+-----
+h5. The following must be filled in by the **_Requester_** when creating the request.
+||| *Problem Statement* | |
+||| *Business Strategy* | |
+||| *Business Value* | |
+
+-----
+h5. The following must be filled in by the **_Requester and UX Designer_** together.
+||| *User Story* | |
+||| *Technical Assessment* | |
+||| *Risk Assessment* | |
+||| *Timeline* | |
+
+-----
+h5. The following must be filled in by the **_UX Designer_**.
+||| *Scope* | |
+||| *UX Segment* | |",{panel:BGColor=#FFA233}*Please make sure you update policies in the Github repo - https://github.com/paidy/risk-policy*{panel},,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,559382,MONEY-8108,[Impl] Akka Persistence 0.59 → 0.98,In Progress,09/Apr/26 2:38 PM
+[neo-payments] (staging-only) Use financial-data-view OpenSearch in shadow mode,MONEY-8393,1149039,Task,NEEDS REVIEW,MONEY,Mega Merchants Engineering,software,Srikumar Ganesan,638802a13e79f12e57240cb5,,,NA,,Teakay Pattayawij,712020:b80c544e-987f-4fe5-b8ff-3f6bcff58dd5,Leandro Galvan,630c8f446856bdd60a9e366e,Leandro Galvan,630c8f446856bdd60a9e366e,09/Apr/26 9:29 AM,13/Apr/26 9:58 AM,,,,0,Compare results of the different queries when getting from different OpenSearch.,,anton.solovyev,Leandro Galvan,Nina Hanzlikova,Teakay Pattayawij,712020:dd058d4d-11a8-4224-8e2b-be7ef57fecd3,630c8f446856bdd60a9e366e,5f6d9576f0d4010070588d37,712020:b80c544e-987f-4fe5-b8ff-3f6bcff58dd5,,,,,,,,,PRODENG-9939,PRODENG-10234,,,,,,,,,,,,,,"h3. Expectations upon completion:
+Add a list of the items expected to be completed for this task to be marked as done. 
+
+* Update X client to version vA.B.C. in repo Y
+
+* Refactor this piece of code which is also touched by the above change. 
+
+----
+
+
+h3. Context:
+Why is this ticket needed? Further details that would be relevant to the person that will complete the task. For example, links to related PRs, links to documentation. 
+
+Notes:
+* Do not put findings or results of a ticket in the description, link them below in the comments.
+
+* Do not put links to Jira tickets in the description, use the link issue button",,,,,,,,AWS-Core-Production (706323744366),,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@3ee47536,,,,,,,,,,,,,Addon,Automation,Component,Field,IssueType,Permission,Plugin,Project,Workflow,,,,,,,,,,,,,,,,"_Please refer to [BX Request Policy|https://paidy-portal.atlassian.net/wiki/x/AQDRr] to understand how to fill in this form._
+
+-----
+
+h5. The following must be filled in by the **_Requester_** when creating the request.
+|| *Scope* | |
+|| *Business Objective* | |
+|| *Desired Outcomes & Expected Results* | |
+|| *Desired Outputs* | |
+|| *Required Content* | |
+|| *Context and Additional Information* | |
+
+h6. Reference
+|| *As Is* || *To Be* ||
+| | |
+| | |
+
+-----
+
+h5. The following must be filled in by the **_Requester and BXVD Designer_** together.
+|| *Urgency* | |
+|| *Timeline* | |
+
+-----
+
+h5. The following must be filled in by the **_BXVD Designer_**.
+|| *Scope* | |",,false,,,,,,,,,,,,,,,,,,,,,,amazon,3 pay,OL,,,,,,,,,,,,,,,,Non Amazon,Non Amazon,Non Amazon,,,,Jeremy Turner,5cf89601955d8c0f3c8cb9a2,,,,,,,,,,,,,,Standard,,,,,,,,,,,0.0,,,,,,,,No,Internal,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No need,No Impact,,,,,,,,,,,,,,"||| *Changeset* ||| *As Is* ||| *To Be* ||| *Reason for Change* |
+||| *Dataset* | | | |
+||| *Entity* | | | |
+||| *Attribute* | | | |
+
+_Dataset: for comprehensive changes in the dataset (e.g., changes affecting more than 3 entities within the dataset) or a new dataset replacing an existing one, provide the datasheet for the new dataset._
+
+_Entity/Attribute: include the Data Dictionary identifier, if applicable; if the name(s) change, append the new name to the existing data dictionary identifier._",,,,,,,,,,,,,,,,Cross domain dependencies,No,,,,,,,"h1. Background 
+
+・// Any relevant information on the context behind the ticket
+
+h1. Definition of done
+
+・// What has to be done for the ticket to be considered done. 
+
+h1. Technical Details (if applicable)
+
+・// Any relevant supporting technical information
+
+h1. External QA strategy (if applicable)
+
+・// What has to be done by a QA representative to verify this change
+
+h1. Notes (if applicable)
+
+・// Questions, references to previous works, etc.","h1. Summary
+
+・
+
+h1. Technical Overview
+
+・
+
+h1. QA/Testing
+
+・
+","【新規加盟店or既存加盟店】
+
+
+
+【問い合わせ元の加盟店名・パートナー名】
+
+
+
+【カート】
+
+
+
+【加盟店からの質問（原文またはLink）】
+
+
+
+【聞きたいポイント・仮説・調査結果等】
+
+
+",,,,,,,,,,,"{pullrequest={dataType=pullrequest, state=OPEN, stateCount=1}, json={""cachedValue"":{""errors"":[],""summary"":{""pullrequest"":{""overall"":{""count"":1,""lastUpdated"":""2026-04-13T12:41:11.000+0900"",""stateCount"":1,""state"":""OPEN"",""dataType"":""pullrequest"",""open"":true},""byInstanceType"":{""GitHub"":{""count"":1,""name"":""GitHub""}}}}},""isStale"":true}}",,,,,,,,,,,,,,,,,,,services-01,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,None,"If you proceed, this Change Request will be abandoned. Please provide an explanation in the comment below","If you proceed, this Change Request will be marked as Defective. Please add the reference to the Jira ticket explaining the defect introduced by this Change Request.","If you proceed, this Change Request will be marked as Non Compliant. Please provide an explanation in the comment below",,,,"h6.予算・BC
+|| *想定予算（弊社負担）* | |
+|| *Business Case作成（Y / N）　＋URL* | |
+|| *承認状況* | |
+
+h6. キャンペーン情報
+|| *加盟店名 or 合同キャンペーンの場合はリスト提示* | |
+|| *CPタイトル* | |
+|| *CP実施期間* | |
+
+
+h6. 加盟店情報
+|| *サイト名* | |
+|| *遷移先のURL* | |
+|| *対応分割回数（1 / 3 / 6 / 12）* | |
+|| *補足事項* | |
+
+h6. キャンペーン条件
+|| *還元方法（ペイディCB）* | |
+|| *還元率 / 還元額* | |
+|| *対象ユーザー（新規 / 既存 / 指定）* | |
+|| *対象商品・条件（全商品 / 商品指定 / 金額条件* | |
+|| *CB上限金額* | |
+|| *CB付与タイミング* | |
+
+h6. 露出・クリエイティブ
+|| *バナー（弊社 / 加盟店）加盟店において必要なバナーはサイズも記載* | |
+|| *LP作成（加盟店 / 弊社テンプレ）* | |
+|| *オウンドメディア利用有無（メルマガ / X / WEB / アプリ）* | |
+|| *入稿期限（加盟店側への提出日）* | |",,,,,,,,,Not a Master Ticket,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dave Kobayashi,John Ghanotakis,6371a9d53c26ca7fa0d0325b,5e587cab4befbd0c96ca533e,,,,,,,,,,,Bank Transfer (Ariba),,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1|i2x8sn:,,,,,,,,,,,,Maintenance,,,Domestic（国内送金）,,,,,,,,,,,,"*Background*
+_<Provide context by stating the current situation to explain why the request was raised>_
+\\
+\\
+----
+*Objective*
+_<Describe the goals of the request by stating what we want to accomplish>_
+\\
+\\
+----
+*Business Logic*
+_<Provide details on the business flow, its functionality and behavior>_
+\\
+\\
+----
+*Dependencies*
+_<Provide information on any functional and component dependencies on the request>_
+\\
+\\
+----
+*Acceptance Criteria*
+_<Describe the set of conditions required to be met in order for the deliverables to be accepted>_
+\\
+\\",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"{panel} For Block List Requests, list the data points to blacklist {panel}
+
+{panel} For Update Limits Requests, please make sure you update policies in the Github repo: https://github.com/paidy/risk-policy {panel}
+
+----",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Other,,,Monthly,Next business Day,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,10.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,500,,,,,"_Please refer to [UI/UX Request Policy|https://paidy-portal.atlassian.net/wiki/x/Z4HGqw] to understand how to fill in this form._
+-----
+h5. The following must be filled in by the **_Requester_** when creating the request.
+||| *Problem Statement* | |
+||| *Business Strategy* | |
+||| *Business Value* | |
+
+-----
+h5. The following must be filled in by the **_Requester and UX Designer_** together.
+||| *User Story* | |
+||| *Technical Assessment* | |
+||| *Risk Assessment* | |
+||| *Timeline* | |
+
+-----
+h5. The following must be filled in by the **_UX Designer_**.
+||| *Scope* | |
+||| *UX Segment* | |",{panel:BGColor=#FFA233}*Please make sure you update policies in the Github repo - https://github.com/paidy/risk-policy*{panel},,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-04-10 05:53:07.691,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,10/Apr/26 2:53 PM;712020:b80c544e-987f-4fe5-b8ff-3f6bcff58dd5;Is it correct that in {{neo-payments}} we have only read?,,,,In Progress,09/Apr/26 9:29 AM
+[core-payments] Investigate corrupted events during deployments,MONEY-8368,1128667,Task,NEEDS REVIEW,MONEY,Mega Merchants Engineering,software,Srikumar Ganesan,638802a13e79f12e57240cb5,,,NA,,anton.solovyev,712020:dd058d4d-11a8-4224-8e2b-be7ef57fecd3,anton.solovyev,712020:dd058d4d-11a8-4224-8e2b-be7ef57fecd3,anton.solovyev,712020:dd058d4d-11a8-4224-8e2b-be7ef57fecd3,30/Mar/26 10:59 AM,07/Apr/26 3:55 PM,,,,0,"example:
+
+
+{noformat}persistence_id       | tag2                                | instant_from_uuid            | seq_nr     | timestamp_from_event         | writer_uuid
+------------------------------------------------------------------------------------------------------------------------------------------------------
+pay_acM6ETkAACsA3SCU | PaidyPaymentCreated                 | 2026-03-25T01:27:45.062Z     | 1          | 2026-03-25T01:27:45.062Z     | ba197bbf-9ec0-4e84-81ba-3beae4c717c3
+pay_acM6ETkAACsA3SCU | PaidyPaymentAuthenticated           | 2026-03-25T01:27:45.774Z     | 2          | 2026-03-25T01:27:45.774Z     | ba197bbf-9ec0-4e84-81ba-3beae4c717c3
+pay_acM6ETkAACsA3SCU | PaidyPaymentConfigured              | 2026-03-25T01:27:45.792Z     | 3          | 2026-03-25T01:27:45.792Z     | ba197bbf-9ec0-4e84-81ba-3beae4c717c3
+pay_acM6ETkAACsA3SCU | PaidyPaymentConfigured              | 2026-03-25T01:27:45.900Z     | 4          | 2026-03-25T01:27:45.900Z     | ba197bbf-9ec0-4e84-81ba-3beae4c717c3
+pay_acM6ETkAACsA3SCU | PaidyPaymentPatched                 | 2026-03-25T01:27:46.432Z     | 4          | 2026-03-25T01:27:46.429Z     | 833054d3-d1a7-4b07-bf1b-ce7ecc45b5ec
+pay_acM6ETkAACsA3SCU | PaidyPaymentConfigured              | 2026-03-25T01:27:46.470Z     | 5          | 2026-03-25T01:27:46.470Z     | 833054d3-d1a7-4b07-bf1b-ce7ecc45b5ec
+pay_acM6ETkAACsA3SCU | PaidyPaymentAuthorized              | 2026-03-25T01:27:46.557Z     | 6          | 2026-03-25T01:27:46.556Z     | 833054d3-d1a7-4b07-bf1b-ce7ecc45b5ec
+pay_acM6ETkAACsA3SCU | PaidyPaymentCaptured                | 2026-03-25T01:27:46.915Z     | 7          | 2026-03-25T01:27:46.914Z     | 833054d3-d1a7-4b07-bf1b-ce7ecc45b5ec
+pay_acM6ETkAACsA3SCU | PaidyPaymentClosed                  | 2026-03-25T01:27:46.920Z     | 8          | 2026-03-25T01:27:46.920Z     | 833054d3-d1a7-4b07-bf1b-ce7ecc45b5ec{noformat}
+
+deployment: [https://app.circleci.com/pipelines/github/paidy/core-payments/2548/workflows/3537a16f-f034-4bb5-a604-117a254a8853|https://app.circleci.com/pipelines/github/paidy/core-payments/2548/workflows/3537a16f-f034-4bb5-a604-117a254a8853]",,anton.solovyev,Leandro Galvan,Nina Hanzlikova,,712020:dd058d4d-11a8-4224-8e2b-be7ef57fecd3,630c8f446856bdd60a9e366e,5f6d9576f0d4010070588d37,,,,,,,,,,,,,,,,,,,,,,,,,"h3. Expectations upon completion:
+Add a list of the items expected to be completed for this task to be marked as done. 
+
+* Update X client to version vA.B.C. in repo Y
+
+* Refactor this piece of code which is also touched by the above change. 
+
+----
+
+
+h3. Context:
+Why is this ticket needed? Further details that would be relevant to the person that will complete the task. For example, links to related PRs, links to documentation. 
+
+Notes:
+* Do not put findings or results of a ticket in the description, link them below in the comments.
+
+* Do not put links to Jira tickets in the description, use the link issue button",,,,,,,,AWS-Core-Production (706323744366),,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@74b3ca71,,,,,,,,,,,,,Addon,Automation,Component,Field,IssueType,Permission,Plugin,Project,Workflow,,,,,,,,,,,,,,,,"_Please refer to [BX Request Policy|https://paidy-portal.atlassian.net/wiki/x/AQDRr] to understand how to fill in this form._
+
+-----
+
+h5. The following must be filled in by the **_Requester_** when creating the request.
+|| *Scope* | |
+|| *Business Objective* | |
+|| *Desired Outcomes & Expected Results* | |
+|| *Desired Outputs* | |
+|| *Required Content* | |
+|| *Context and Additional Information* | |
+
+h6. Reference
+|| *As Is* || *To Be* ||
+| | |
+| | |
+
+-----
+
+h5. The following must be filled in by the **_Requester and BXVD Designer_** together.
+|| *Urgency* | |
+|| *Timeline* | |
+
+-----
+
+h5. The following must be filled in by the **_BXVD Designer_**.
+|| *Scope* | |",,false,,,,,,,,,,,,,,,,,,,,,,amazon,3 pay,OL,,,,,,,,,,,,,,,,Non Amazon,Non Amazon,Non Amazon,,,,Jeremy Turner,5cf89601955d8c0f3c8cb9a2,,,,,,,,,,,,,,Standard,,,,,,,,,,,0.0,,,,,,,,No,Internal,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No need,No Impact,,,,,,,,,,,,,,"||| *Changeset* ||| *As Is* ||| *To Be* ||| *Reason for Change* |
+||| *Dataset* | | | |
+||| *Entity* | | | |
+||| *Attribute* | | | |
+
+_Dataset: for comprehensive changes in the dataset (e.g., changes affecting more than 3 entities within the dataset) or a new dataset replacing an existing one, provide the datasheet for the new dataset._
+
+_Entity/Attribute: include the Data Dictionary identifier, if applicable; if the name(s) change, append the new name to the existing data dictionary identifier._",,,,,,,,,,,,,,,,Cross domain dependencies,No,,,,,,,"h1. Background 
+
+・// Any relevant information on the context behind the ticket
+
+h1. Definition of done
+
+・// What has to be done for the ticket to be considered done. 
+
+h1. Technical Details (if applicable)
+
+・// Any relevant supporting technical information
+
+h1. External QA strategy (if applicable)
+
+・// What has to be done by a QA representative to verify this change
+
+h1. Notes (if applicable)
+
+・// Questions, references to previous works, etc.","h1. Summary
+
+・
+
+h1. Technical Overview
+
+・
+
+h1. QA/Testing
+
+・
+","【新規加盟店or既存加盟店】
+
+
+
+【問い合わせ元の加盟店名・パートナー名】
+
+
+
+【カート】
+
+
+
+【加盟店からの質問（原文またはLink）】
+
+
+
+【聞きたいポイント・仮説・調査結果等】
+
+
+",,,,,,,,,,,{},,,,,,,,,,,,,,,,,,,services-01,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,None,"If you proceed, this Change Request will be abandoned. Please provide an explanation in the comment below","If you proceed, this Change Request will be marked as Defective. Please add the reference to the Jira ticket explaining the defect introduced by this Change Request.","If you proceed, this Change Request will be marked as Non Compliant. Please provide an explanation in the comment below",,,,"h6.予算・BC
+|| *想定予算（弊社負担）* | |
+|| *Business Case作成（Y / N）　＋URL* | |
+|| *承認状況* | |
+
+h6. キャンペーン情報
+|| *加盟店名 or 合同キャンペーンの場合はリスト提示* | |
+|| *CPタイトル* | |
+|| *CP実施期間* | |
+
+
+h6. 加盟店情報
+|| *サイト名* | |
+|| *遷移先のURL* | |
+|| *対応分割回数（1 / 3 / 6 / 12）* | |
+|| *補足事項* | |
+
+h6. キャンペーン条件
+|| *還元方法（ペイディCB）* | |
+|| *還元率 / 還元額* | |
+|| *対象ユーザー（新規 / 既存 / 指定）* | |
+|| *対象商品・条件（全商品 / 商品指定 / 金額条件* | |
+|| *CB上限金額* | |
+|| *CB付与タイミング* | |
+
+h6. 露出・クリエイティブ
+|| *バナー（弊社 / 加盟店）加盟店において必要なバナーはサイズも記載* | |
+|| *LP作成（加盟店 / 弊社テンプレ）* | |
+|| *オウンドメディア利用有無（メルマガ / X / WEB / アプリ）* | |
+|| *入稿期限（加盟店側への提出日）* | |",,,,,,,,,Not a Master Ticket,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dave Kobayashi,John Ghanotakis,6371a9d53c26ca7fa0d0325b,5e587cab4befbd0c96ca533e,,,,,,,,,,,Bank Transfer (Ariba),,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1|i2u1j3:,,,,,,,,,,,,Maintenance,,,Domestic（国内送金）,,,,,,,,,,,,"*Background*
+_<Provide context by stating the current situation to explain why the request was raised>_
+\\
+\\
+----
+*Objective*
+_<Describe the goals of the request by stating what we want to accomplish>_
+\\
+\\
+----
+*Business Logic*
+_<Provide details on the business flow, its functionality and behavior>_
+\\
+\\
+----
+*Dependencies*
+_<Provide information on any functional and component dependencies on the request>_
+\\
+\\
+----
+*Acceptance Criteria*
+_<Describe the set of conditions required to be met in order for the deliverables to be accepted>_
+\\
+\\",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"{panel} For Block List Requests, list the data points to blacklist {panel}
+
+{panel} For Update Limits Requests, please make sure you update policies in the Github repo: https://github.com/paidy/risk-policy {panel}
+
+----",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Other,,,Monthly,Next business Day,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,10.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,500,,,,,"_Please refer to [UI/UX Request Policy|https://paidy-portal.atlassian.net/wiki/x/Z4HGqw] to understand how to fill in this form._
+-----
+h5. The following must be filled in by the **_Requester_** when creating the request.
+||| *Problem Statement* | |
+||| *Business Strategy* | |
+||| *Business Value* | |
+
+-----
+h5. The following must be filled in by the **_Requester and UX Designer_** together.
+||| *User Story* | |
+||| *Technical Assessment* | |
+||| *Risk Assessment* | |
+||| *Timeline* | |
+
+-----
+h5. The following must be filled in by the **_UX Designer_**.
+||| *Scope* | |
+||| *UX Segment* | |",{panel:BGColor=#FFA233}*Please make sure you update policies in the Github repo - https://github.com/paidy/risk-policy*{panel},,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,07/Apr/26 3:55 PM;712020:dd058d4d-11a8-4224-8e2b-be7ef57fecd3;[https://paidy-portal.atlassian.net/wiki/spaces/PAYENG/pages/4944822331/core-payments+SplitBrain+problem+during+redeployment|https://paidy-portal.atlassian.net/wiki/spaces/PAYENG/pages/4944822331/core-payments+SplitBrain+problem+during+redeployment|smart-link] ,,,,In Progress,30/Mar/26 10:59 AM
+Block payment amount increase for non-compliant payments,MONEY-8362,1125427,Task,NEEDS REVIEW,MONEY,Mega Merchants Engineering,software,Srikumar Ganesan,638802a13e79f12e57240cb5,,,NA,,Teakay Pattayawij,712020:b80c544e-987f-4fe5-b8ff-3f6bcff58dd5,Leandro Galvan,630c8f446856bdd60a9e366e,Leandro Galvan,630c8f446856bdd60a9e366e,27/Mar/26 3:18 PM,07/Apr/26 11:02 AM,,,,0,,,anton.solovyev,Leandro Galvan,Nina Hanzlikova,,712020:dd058d4d-11a8-4224-8e2b-be7ef57fecd3,630c8f446856bdd60a9e366e,5f6d9576f0d4010070588d37,,,,,,,,,,,,ARCH-1286,,BDBNPL-941,,BDBNPL-874,,,,,,,,,"h3. Expectations upon completion:
+Add a list of the items expected to be completed for this task to be marked as done. 
+
+* Update X client to version vA.B.C. in repo Y
+
+* Refactor this piece of code which is also touched by the above change. 
+
+----
+
+
+h3. Context:
+Why is this ticket needed? Further details that would be relevant to the person that will complete the task. For example, links to related PRs, links to documentation. 
+
+Notes:
+* Do not put findings or results of a ticket in the description, link them below in the comments.
+
+* Do not put links to Jira tickets in the description, use the link issue button",,,,,,,,AWS-Core-Production (706323744366),,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@27e4c5d2,,,,,,,,,,,,,Addon,Automation,Component,Field,IssueType,Permission,Plugin,Project,Workflow,,,,,,,,,,,,,,,,"_Please refer to [BX Request Policy|https://paidy-portal.atlassian.net/wiki/x/AQDRr] to understand how to fill in this form._
+
+-----
+
+h5. The following must be filled in by the **_Requester_** when creating the request.
+|| *Scope* | |
+|| *Business Objective* | |
+|| *Desired Outcomes & Expected Results* | |
+|| *Desired Outputs* | |
+|| *Required Content* | |
+|| *Context and Additional Information* | |
+
+h6. Reference
+|| *As Is* || *To Be* ||
+| | |
+| | |
+
+-----
+
+h5. The following must be filled in by the **_Requester and BXVD Designer_** together.
+|| *Urgency* | |
+|| *Timeline* | |
+
+-----
+
+h5. The following must be filled in by the **_BXVD Designer_**.
+|| *Scope* | |",,false,,,,,,,,,,,,,,,,,,,,,,amazon,3 pay,OL,,,,,,,,,,,,,,,,Non Amazon,Non Amazon,Non Amazon,,,,Jeremy Turner,5cf89601955d8c0f3c8cb9a2,,,,,,,,,,,,,,Standard,,,,,,,,,,,0.0,,,,,,,,No,Internal,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No need,No Impact,,,,,,,,,,,,,,"||| *Changeset* ||| *As Is* ||| *To Be* ||| *Reason for Change* |
+||| *Dataset* | | | |
+||| *Entity* | | | |
+||| *Attribute* | | | |
+
+_Dataset: for comprehensive changes in the dataset (e.g., changes affecting more than 3 entities within the dataset) or a new dataset replacing an existing one, provide the datasheet for the new dataset._
+
+_Entity/Attribute: include the Data Dictionary identifier, if applicable; if the name(s) change, append the new name to the existing data dictionary identifier._",,,,,,,,,,,,,,,,Cross domain dependencies,No,,,,,,,"h1. Background 
+
+・// Any relevant information on the context behind the ticket
+
+h1. Definition of done
+
+・// What has to be done for the ticket to be considered done. 
+
+h1. Technical Details (if applicable)
+
+・// Any relevant supporting technical information
+
+h1. External QA strategy (if applicable)
+
+・// What has to be done by a QA representative to verify this change
+
+h1. Notes (if applicable)
+
+・// Questions, references to previous works, etc.","h1. Summary
+
+・
+
+h1. Technical Overview
+
+・
+
+h1. QA/Testing
+
+・
+","【新規加盟店or既存加盟店】
+
+
+
+【問い合わせ元の加盟店名・パートナー名】
+
+
+
+【カート】
+
+
+
+【加盟店からの質問（原文またはLink）】
+
+
+
+【聞きたいポイント・仮説・調査結果等】
+
+
+",,,,,,,,,,,"{pullrequest={dataType=pullrequest, state=OPEN, stateCount=2}, json={""cachedValue"":{""errors"":[],""summary"":{""pullrequest"":{""overall"":{""count"":2,""lastUpdated"":""2026-04-09T16:03:10.000+0900"",""stateCount"":2,""state"":""OPEN"",""dataType"":""pullrequest"",""open"":true},""byInstanceType"":{""GitHub"":{""count"":2,""name"":""GitHub""}}}}},""isStale"":true}}",,,,,,,,,,,,,,,,,,,services-01,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,None,"If you proceed, this Change Request will be abandoned. Please provide an explanation in the comment below","If you proceed, this Change Request will be marked as Defective. Please add the reference to the Jira ticket explaining the defect introduced by this Change Request.","If you proceed, this Change Request will be marked as Non Compliant. Please provide an explanation in the comment below",,,,"h6.予算・BC
+|| *想定予算（弊社負担）* | |
+|| *Business Case作成（Y / N）　＋URL* | |
+|| *承認状況* | |
+
+h6. キャンペーン情報
+|| *加盟店名 or 合同キャンペーンの場合はリスト提示* | |
+|| *CPタイトル* | |
+|| *CP実施期間* | |
+
+
+h6. 加盟店情報
+|| *サイト名* | |
+|| *遷移先のURL* | |
+|| *対応分割回数（1 / 3 / 6 / 12）* | |
+|| *補足事項* | |
+
+h6. キャンペーン条件
+|| *還元方法（ペイディCB）* | |
+|| *還元率 / 還元額* | |
+|| *対象ユーザー（新規 / 既存 / 指定）* | |
+|| *対象商品・条件（全商品 / 商品指定 / 金額条件* | |
+|| *CB上限金額* | |
+|| *CB付与タイミング* | |
+
+h6. 露出・クリエイティブ
+|| *バナー（弊社 / 加盟店）加盟店において必要なバナーはサイズも記載* | |
+|| *LP作成（加盟店 / 弊社テンプレ）* | |
+|| *オウンドメディア利用有無（メルマガ / X / WEB / アプリ）* | |
+|| *入稿期限（加盟店側への提出日）* | |",,,,,,,,,Not a Master Ticket,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dave Kobayashi,John Ghanotakis,6371a9d53c26ca7fa0d0325b,5e587cab4befbd0c96ca533e,,,,,,,,,,,Bank Transfer (Ariba),,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1|i2tm3j:,,,,,,,,,,,,Maintenance,,,Domestic（国内送金）,,,,,,,,,,,,"*Background*
+_<Provide context by stating the current situation to explain why the request was raised>_
+\\
+\\
+----
+*Objective*
+_<Describe the goals of the request by stating what we want to accomplish>_
+\\
+\\
+----
+*Business Logic*
+_<Provide details on the business flow, its functionality and behavior>_
+\\
+\\
+----
+*Dependencies*
+_<Provide information on any functional and component dependencies on the request>_
+\\
+\\
+----
+*Acceptance Criteria*
+_<Describe the set of conditions required to be met in order for the deliverables to be accepted>_
+\\
+\\",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"{panel} For Block List Requests, list the data points to blacklist {panel}
+
+{panel} For Update Limits Requests, please make sure you update policies in the Github repo: https://github.com/paidy/risk-policy {panel}
+
+----",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Other,,,Monthly,Next business Day,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,10.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,500,,,,,"_Please refer to [UI/UX Request Policy|https://paidy-portal.atlassian.net/wiki/x/Z4HGqw] to understand how to fill in this form._
+-----
+h5. The following must be filled in by the **_Requester_** when creating the request.
+||| *Problem Statement* | |
+||| *Business Strategy* | |
+||| *Business Value* | |
+
+-----
+h5. The following must be filled in by the **_Requester and UX Designer_** together.
+||| *User Story* | |
+||| *Technical Assessment* | |
+||| *Risk Assessment* | |
+||| *Timeline* | |
+
+-----
+h5. The following must be filled in by the **_UX Designer_**.
+||| *Scope* | |
+||| *UX Segment* | |",{panel:BGColor=#FFA233}*Please make sure you update policies in the Github repo - https://github.com/paidy/risk-policy*{panel},,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,2026-04-03 04:09:46.42,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,03/Apr/26 1:09 PM;712020:dd058d4d-11a8-4224-8e2b-be7ef57fecd3;We should receive OK from compliance side as well for release,,,,In Progress,27/Mar/26 3:18 PM
+[core-payments] Add new 'WriteOff' charge kind,MONEY-8339,1095797,Task,QA,MONEY,Mega Merchants Engineering,software,Srikumar Ganesan,638802a13e79f12e57240cb5,,,NA,,Leandro Galvan,630c8f446856bdd60a9e366e,Leandro Galvan,630c8f446856bdd60a9e366e,Leandro Galvan,630c8f446856bdd60a9e366e,09/Mar/26 9:37 AM,27/Mar/26 3:59 PM,,,,0,,,anton.solovyev,Leandro Galvan,Nina Hanzlikova,,712020:dd058d4d-11a8-4224-8e2b-be7ef57fecd3,630c8f446856bdd60a9e366e,5f6d9576f0d4010070588d37,,,,,,,,,,,,,SET-4168,,,,,,,,,,,,"h3. Expectations upon completion:
+Add a list of the items expected to be completed for this task to be marked as done. 
+
+* Update X client to version vA.B.C. in repo Y
+
+* Refactor this piece of code which is also touched by the above change. 
+
+----
+
+
+h3. Context:
+Why is this ticket needed? Further details that would be relevant to the person that will complete the task. For example, links to related PRs, links to documentation. 
+
+Notes:
+* Do not put findings or results of a ticket in the description, link them below in the comments.
+
+* Do not put links to Jira tickets in the description, use the link issue button",,,,,,,,AWS-Core-Production (706323744366),,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@65bc5e1,,,,,,,,,,,,,Addon,Automation,Component,Field,IssueType,Permission,Plugin,Project,Workflow,,,,,,,,,,,,,,,,"_Please refer to [BX Request Policy|https://paidy-portal.atlassian.net/wiki/x/AQDRr] to understand how to fill in this form._
+
+-----
+
+h5. The following must be filled in by the **_Requester_** when creating the request.
+|| *Scope* | |
+|| *Business Objective* | |
+|| *Desired Outcomes & Expected Results* | |
+|| *Desired Outputs* | |
+|| *Required Content* | |
+|| *Context and Additional Information* | |
+
+h6. Reference
+|| *As Is* || *To Be* ||
+| | |
+| | |
+
+-----
+
+h5. The following must be filled in by the **_Requester and BXVD Designer_** together.
+|| *Urgency* | |
+|| *Timeline* | |
+
+-----
+
+h5. The following must be filled in by the **_BXVD Designer_**.
+|| *Scope* | |",,false,,,,,,,,,,,,,,,,,,,,,,amazon,3 pay,OL,,,,,,,,,,,,,,,,Non Amazon,Non Amazon,Non Amazon,,,,Jeremy Turner,5cf89601955d8c0f3c8cb9a2,,,,,,,,,,,,,,Standard,,,,,,,,,,,0.0,,,,,,,,No,Internal,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No need,No Impact,,,,,,,,,,,,,,"||| *Changeset* ||| *As Is* ||| *To Be* ||| *Reason for Change* |
+||| *Dataset* | | | |
+||| *Entity* | | | |
+||| *Attribute* | | | |
+
+_Dataset: for comprehensive changes in the dataset (e.g., changes affecting more than 3 entities within the dataset) or a new dataset replacing an existing one, provide the datasheet for the new dataset._
+
+_Entity/Attribute: include the Data Dictionary identifier, if applicable; if the name(s) change, append the new name to the existing data dictionary identifier._",,,,,,,,,,,,,,,,Cross domain dependencies,No,,,,,,,"h1. Background 
+
+・// Any relevant information on the context behind the ticket
+
+h1. Definition of done
+
+・// What has to be done for the ticket to be considered done. 
+
+h1. Technical Details (if applicable)
+
+・// Any relevant supporting technical information
+
+h1. External QA strategy (if applicable)
+
+・// What has to be done by a QA representative to verify this change
+
+h1. Notes (if applicable)
+
+・// Questions, references to previous works, etc.","h1. Summary
+
+・
+
+h1. Technical Overview
+
+・
+
+h1. QA/Testing
+
+・
+","【新規加盟店or既存加盟店】
+
+
+
+【問い合わせ元の加盟店名・パートナー名】
+
+
+
+【カート】
+
+
+
+【加盟店からの質問（原文またはLink）】
+
+
+
+【聞きたいポイント・仮説・調査結果等】
+
+
+",,,,,,,,,,,{},,,,,,,,,,,,,,,,,,,services-01,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,None,"If you proceed, this Change Request will be abandoned. Please provide an explanation in the comment below","If you proceed, this Change Request will be marked as Defective. Please add the reference to the Jira ticket explaining the defect introduced by this Change Request.","If you proceed, this Change Request will be marked as Non Compliant. Please provide an explanation in the comment below",,,,"h6.予算・BC
+|| *想定予算（弊社負担）* | |
+|| *Business Case作成（Y / N）　＋URL* | |
+|| *承認状況* | |
+
+h6. キャンペーン情報
+|| *加盟店名 or 合同キャンペーンの場合はリスト提示* | |
+|| *CPタイトル* | |
+|| *CP実施期間* | |
+
+
+h6. 加盟店情報
+|| *サイト名* | |
+|| *遷移先のURL* | |
+|| *対応分割回数（1 / 3 / 6 / 12）* | |
+|| *補足事項* | |
+
+h6. キャンペーン条件
+|| *還元方法（ペイディCB）* | |
+|| *還元率 / 還元額* | |
+|| *対象ユーザー（新規 / 既存 / 指定）* | |
+|| *対象商品・条件（全商品 / 商品指定 / 金額条件* | |
+|| *CB上限金額* | |
+|| *CB付与タイミング* | |
+
+h6. 露出・クリエイティブ
+|| *バナー（弊社 / 加盟店）加盟店において必要なバナーはサイズも記載* | |
+|| *LP作成（加盟店 / 弊社テンプレ）* | |
+|| *オウンドメディア利用有無（メルマガ / X / WEB / アプリ）* | |
+|| *入稿期限（加盟店側への提出日）* | |",,,,,,,,,Not a Master Ticket,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dave Kobayashi,John Ghanotakis,6371a9d53c26ca7fa0d0325b,5e587cab4befbd0c96ca533e,,,,,,,,,,,Bank Transfer (Ariba),,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1|i2p03z:,,,,,,,,,,,,Maintenance,,,Domestic（国内送金）,,,,,,,,,,,,"*Background*
+_<Provide context by stating the current situation to explain why the request was raised>_
+\\
+\\
+----
+*Objective*
+_<Describe the goals of the request by stating what we want to accomplish>_
+\\
+\\
+----
+*Business Logic*
+_<Provide details on the business flow, its functionality and behavior>_
+\\
+\\
+----
+*Dependencies*
+_<Provide information on any functional and component dependencies on the request>_
+\\
+\\
+----
+*Acceptance Criteria*
+_<Describe the set of conditions required to be met in order for the deliverables to be accepted>_
+\\
+\\",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"{panel} For Block List Requests, list the data points to blacklist {panel}
+
+{panel} For Update Limits Requests, please make sure you update policies in the Github repo: https://github.com/paidy/risk-policy {panel}
+
+----",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Other,,,Monthly,Next business Day,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,10.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,500,,,,,"_Please refer to [UI/UX Request Policy|https://paidy-portal.atlassian.net/wiki/x/Z4HGqw] to understand how to fill in this form._
+-----
+h5. The following must be filled in by the **_Requester_** when creating the request.
+||| *Problem Statement* | |
+||| *Business Strategy* | |
+||| *Business Value* | |
+
+-----
+h5. The following must be filled in by the **_Requester and UX Designer_** together.
+||| *User Story* | |
+||| *Technical Assessment* | |
+||| *Risk Assessment* | |
+||| *Timeline* | |
+
+-----
+h5. The following must be filled in by the **_UX Designer_**.
+||| *Scope* | |
+||| *UX Segment* | |",{panel:BGColor=#FFA233}*Please make sure you update policies in the Github repo - https://github.com/paidy/risk-policy*{panel},,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,In Progress,27/Mar/26 3:59 PM
+Add Google to digital merchants,MONEY-8338,1092505,Sub-task,QA,MONEY,Mega Merchants Engineering,software,Srikumar Ganesan,638802a13e79f12e57240cb5,,,NA,,Leandro Galvan,630c8f446856bdd60a9e366e,Leandro Galvan,630c8f446856bdd60a9e366e,Leandro Galvan,630c8f446856bdd60a9e366e,06/Mar/26 9:17 AM,19/Mar/26 11:05 AM,,,,0,,,anton.solovyev,Leandro Galvan,Nina Hanzlikova,,712020:dd058d4d-11a8-4224-8e2b-be7ef57fecd3,630c8f446856bdd60a9e366e,5f6d9576f0d4010070588d37,,,,,,,,,,,,,,,,,,,,,,,,,"h3. Expectations upon completion:
+Add a list of the items expected to be completed for this task to be marked as done. 
+
+* Update X client to version vA.B.C. in repo Y
+
+* Refactor this piece of code which is also touched by the above change. 
+
+----
+
+
+h3. Context:
+Why is this ticket needed? Further details that would be relevant to the person that will complete the task. For example, links to related PRs, links to documentation. 
+
+Notes:
+* Do not put findings or results of a ticket in the description, link them below in the comments.
+
+* Do not put links to Jira tickets in the description, use the link issue button",,,,,,,,AWS-Core-Production (706323744366),,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@229fa7fa,,,,,,,,,,,,,Addon,Automation,Component,Field,IssueType,Permission,Plugin,Project,Workflow,,,,,,,,,,,,,,,,"_Please refer to [BX Request Policy|https://paidy-portal.atlassian.net/wiki/x/AQDRr] to understand how to fill in this form._
+
+-----
+
+h5. The following must be filled in by the **_Requester_** when creating the request.
+|| *Scope* | |
+|| *Business Objective* | |
+|| *Desired Outcomes & Expected Results* | |
+|| *Desired Outputs* | |
+|| *Required Content* | |
+|| *Context and Additional Information* | |
+
+h6. Reference
+|| *As Is* || *To Be* ||
+| | |
+| | |
+
+-----
+
+h5. The following must be filled in by the **_Requester and BXVD Designer_** together.
+|| *Urgency* | |
+|| *Timeline* | |
+
+-----
+
+h5. The following must be filled in by the **_BXVD Designer_**.
+|| *Scope* | |",,false,,,,,,,,,,,,,,,,,,,,,,amazon,3 pay,OL,,,,,,,,,,,,,,,,Non Amazon,Non Amazon,Non Amazon,,,,Jeremy Turner,5cf89601955d8c0f3c8cb9a2,,,,,,,,,,,,,,Standard,,,,,,,,,,,0.0,,,,,,,,No,Internal,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No need,No Impact,,,,,,,,,,,,,,"||| *Changeset* ||| *As Is* ||| *To Be* ||| *Reason for Change* |
+||| *Dataset* | | | |
+||| *Entity* | | | |
+||| *Attribute* | | | |
+
+_Dataset: for comprehensive changes in the dataset (e.g., changes affecting more than 3 entities within the dataset) or a new dataset replacing an existing one, provide the datasheet for the new dataset._
+
+_Entity/Attribute: include the Data Dictionary identifier, if applicable; if the name(s) change, append the new name to the existing data dictionary identifier._",,,,,,,,,,,,,,,,Cross domain dependencies,No,,,,,,,"h1. Background 
+
+・// Any relevant information on the context behind the ticket
+
+h1. Definition of done
+
+・// What has to be done for the ticket to be considered done. 
+
+h1. Technical Details (if applicable)
+
+・// Any relevant supporting technical information
+
+h1. External QA strategy (if applicable)
+
+・// What has to be done by a QA representative to verify this change
+
+h1. Notes (if applicable)
+
+・// Questions, references to previous works, etc.","h1. Summary
+
+・
+
+h1. Technical Overview
+
+・
+
+h1. QA/Testing
+
+・
+","【新規加盟店or既存加盟店】
+
+
+
+【問い合わせ元の加盟店名・パートナー名】
+
+
+
+【カート】
+
+
+
+【加盟店からの質問（原文またはLink）】
+
+
+
+【聞きたいポイント・仮説・調査結果等】
+
+
+",,,,,,,,,,,"{pullrequest={dataType=pullrequest, state=OPEN, stateCount=1}, json={""cachedValue"":{""errors"":[],""summary"":{""pullrequest"":{""overall"":{""count"":1,""lastUpdated"":""2026-03-17T17:26:12.000+0900"",""stateCount"":1,""state"":""OPEN"",""dataType"":""pullrequest"",""open"":true},""byInstanceType"":{""GitHub"":{""count"":1,""name"":""GitHub""}}}}},""isStale"":true}}",,,,,,,,,,,,,,,,,,,services-01,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,None,"If you proceed, this Change Request will be abandoned. Please provide an explanation in the comment below","If you proceed, this Change Request will be marked as Defective. Please add the reference to the Jira ticket explaining the defect introduced by this Change Request.","If you proceed, this Change Request will be marked as Non Compliant. Please provide an explanation in the comment below",,,,"h6.予算・BC
+|| *想定予算（弊社負担）* | |
+|| *Business Case作成（Y / N）　＋URL* | |
+|| *承認状況* | |
+
+h6. キャンペーン情報
+|| *加盟店名 or 合同キャンペーンの場合はリスト提示* | |
+|| *CPタイトル* | |
+|| *CP実施期間* | |
+
+
+h6. 加盟店情報
+|| *サイト名* | |
+|| *遷移先のURL* | |
+|| *対応分割回数（1 / 3 / 6 / 12）* | |
+|| *補足事項* | |
+
+h6. キャンペーン条件
+|| *還元方法（ペイディCB）* | |
+|| *還元率 / 還元額* | |
+|| *対象ユーザー（新規 / 既存 / 指定）* | |
+|| *対象商品・条件（全商品 / 商品指定 / 金額条件* | |
+|| *CB上限金額* | |
+|| *CB付与タイミング* | |
+
+h6. 露出・クリエイティブ
+|| *バナー（弊社 / 加盟店）加盟店において必要なバナーはサイズも記載* | |
+|| *LP作成（加盟店 / 弊社テンプレ）* | |
+|| *オウンドメディア利用有無（メルマガ / X / WEB / アプリ）* | |
+|| *入稿期限（加盟店側への提出日）* | |",,,,,,,,,Not a Master Ticket,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dave Kobayashi,John Ghanotakis,6371a9d53c26ca7fa0d0325b,5e587cab4befbd0c96ca533e,,,,,,,,,,,Bank Transfer (Ariba),,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1|i2ojaf:,,,,,,,,,,,,Maintenance,,,Domestic（国内送金）,,,,,,,,,,,,"*Background*
+_<Provide context by stating the current situation to explain why the request was raised>_
+\\
+\\
+----
+*Objective*
+_<Describe the goals of the request by stating what we want to accomplish>_
+\\
+\\
+----
+*Business Logic*
+_<Provide details on the business flow, its functionality and behavior>_
+\\
+\\
+----
+*Dependencies*
+_<Provide information on any functional and component dependencies on the request>_
+\\
+\\
+----
+*Acceptance Criteria*
+_<Describe the set of conditions required to be met in order for the deliverables to be accepted>_
+\\
+\\",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"{panel} For Block List Requests, list the data points to blacklist {panel}
+
+{panel} For Update Limits Requests, please make sure you update policies in the Github repo: https://github.com/paidy/risk-policy {panel}
+
+----",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Other,,,Monthly,Next business Day,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,10.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,500,,,,,"_Please refer to [UI/UX Request Policy|https://paidy-portal.atlassian.net/wiki/x/Z4HGqw] to understand how to fill in this form._
+-----
+h5. The following must be filled in by the **_Requester_** when creating the request.
+||| *Problem Statement* | |
+||| *Business Strategy* | |
+||| *Business Value* | |
+
+-----
+h5. The following must be filled in by the **_Requester and UX Designer_** together.
+||| *User Story* | |
+||| *Technical Assessment* | |
+||| *Risk Assessment* | |
+||| *Timeline* | |
+
+-----
+h5. The following must be filled in by the **_UX Designer_**.
+||| *Scope* | |
+||| *UX Segment* | |",{panel:BGColor=#FFA233}*Please make sure you update policies in the Github repo - https://github.com/paidy/risk-policy*{panel},,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1076484,MONEY-8330,Add support for Google,In Progress,18/Mar/26 11:12 AM
+Switch shadow mode charge fields to live mode,MONEY-8318,1054279,Sub-task,NEEDS REVIEW,MONEY,Mega Merchants Engineering,software,Srikumar Ganesan,638802a13e79f12e57240cb5,,,NA,,Teakay Pattayawij,712020:b80c544e-987f-4fe5-b8ff-3f6bcff58dd5,Leandro Galvan,630c8f446856bdd60a9e366e,Leandro Galvan,630c8f446856bdd60a9e366e,18/Feb/26 2:15 PM,10/Apr/26 7:09 PM,,,,0,"For staging:
+
+* Choose a date (e.g. today at 2pm)
+* Update charges so if the {{pushedAt}} is before that date we use {{shadow_xxx}} field, and if it’s after or on that date, we use just {{xxx}} field (without shadow).
+* Update both core-payments and core-installment-plans
+
+For prod:
+
+* Change date to {{2026-05-01}} and deploy core-payments and core-installment-plans.",,anton.solovyev,Leandro Galvan,Nina Hanzlikova,,712020:dd058d4d-11a8-4224-8e2b-be7ef57fecd3,630c8f446856bdd60a9e366e,5f6d9576f0d4010070588d37,,,,,,,,,,,,,,,,,,,,,,,,,"h3. Expectations upon completion:
+Add a list of the items expected to be completed for this task to be marked as done. 
+
+* Update X client to version vA.B.C. in repo Y
+
+* Refactor this piece of code which is also touched by the above change. 
+
+----
+
+
+h3. Context:
+Why is this ticket needed? Further details that would be relevant to the person that will complete the task. For example, links to related PRs, links to documentation. 
+
+Notes:
+* Do not put findings or results of a ticket in the description, link them below in the comments.
+
+* Do not put links to Jira tickets in the description, use the link issue button",,,,,,,,AWS-Core-Production (706323744366),,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@6c516719,,,,,,,,,,,,,Addon,Automation,Component,Field,IssueType,Permission,Plugin,Project,Workflow,,,,,,,,,,,,,,,,"_Please refer to [BX Request Policy|https://paidy-portal.atlassian.net/wiki/x/AQDRr] to understand how to fill in this form._
+
+-----
+
+h5. The following must be filled in by the **_Requester_** when creating the request.
+|| *Scope* | |
+|| *Business Objective* | |
+|| *Desired Outcomes & Expected Results* | |
+|| *Desired Outputs* | |
+|| *Required Content* | |
+|| *Context and Additional Information* | |
+
+h6. Reference
+|| *As Is* || *To Be* ||
+| | |
+| | |
+
+-----
+
+h5. The following must be filled in by the **_Requester and BXVD Designer_** together.
+|| *Urgency* | |
+|| *Timeline* | |
+
+-----
+
+h5. The following must be filled in by the **_BXVD Designer_**.
+|| *Scope* | |",,false,,,,,,,,,,,,,,,,,,,,,,amazon,3 pay,OL,,,,,,,,,,,,,,,,Non Amazon,Non Amazon,Non Amazon,,,,Jeremy Turner,5cf89601955d8c0f3c8cb9a2,,,,,,,,,,,,,,Standard,,,,,,,,,,,0.0,,,,,,,,No,Internal,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No need,No Impact,,,,,,,,,,,,,,"||| *Changeset* ||| *As Is* ||| *To Be* ||| *Reason for Change* |
+||| *Dataset* | | | |
+||| *Entity* | | | |
+||| *Attribute* | | | |
+
+_Dataset: for comprehensive changes in the dataset (e.g., changes affecting more than 3 entities within the dataset) or a new dataset replacing an existing one, provide the datasheet for the new dataset._
+
+_Entity/Attribute: include the Data Dictionary identifier, if applicable; if the name(s) change, append the new name to the existing data dictionary identifier._",,,,,,,,,,,,,,,,Cross domain dependencies,No,,,,,,,"h1. Background 
+
+・// Any relevant information on the context behind the ticket
+
+h1. Definition of done
+
+・// What has to be done for the ticket to be considered done. 
+
+h1. Technical Details (if applicable)
+
+・// Any relevant supporting technical information
+
+h1. External QA strategy (if applicable)
+
+・// What has to be done by a QA representative to verify this change
+
+h1. Notes (if applicable)
+
+・// Questions, references to previous works, etc.","h1. Summary
+
+・
+
+h1. Technical Overview
+
+・
+
+h1. QA/Testing
+
+・
+","【新規加盟店or既存加盟店】
+
+
+
+【問い合わせ元の加盟店名・パートナー名】
+
+
+
+【カート】
+
+
+
+【加盟店からの質問（原文またはLink）】
+
+
+
+【聞きたいポイント・仮説・調査結果等】
+
+
+",,,,,,,,,,,"{pullrequest={dataType=pullrequest, state=OPEN, stateCount=2}, json={""cachedValue"":{""errors"":[],""summary"":{""pullrequest"":{""overall"":{""count"":2,""lastUpdated"":""2026-04-13T14:13:35.000+0900"",""stateCount"":2,""state"":""OPEN"",""dataType"":""pullrequest"",""open"":true},""byInstanceType"":{""GitHub"":{""count"":2,""name"":""GitHub""}}}}},""isStale"":true}}",,,,,,,,,,,,,,,,,,,services-01,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,None,"If you proceed, this Change Request will be abandoned. Please provide an explanation in the comment below","If you proceed, this Change Request will be marked as Defective. Please add the reference to the Jira ticket explaining the defect introduced by this Change Request.","If you proceed, this Change Request will be marked as Non Compliant. Please provide an explanation in the comment below",,,,"h6.予算・BC
+|| *想定予算（弊社負担）* | |
+|| *Business Case作成（Y / N）　＋URL* | |
+|| *承認状況* | |
+
+h6. キャンペーン情報
+|| *加盟店名 or 合同キャンペーンの場合はリスト提示* | |
+|| *CPタイトル* | |
+|| *CP実施期間* | |
+
+
+h6. 加盟店情報
+|| *サイト名* | |
+|| *遷移先のURL* | |
+|| *対応分割回数（1 / 3 / 6 / 12）* | |
+|| *補足事項* | |
+
+h6. キャンペーン条件
+|| *還元方法（ペイディCB）* | |
+|| *還元率 / 還元額* | |
+|| *対象ユーザー（新規 / 既存 / 指定）* | |
+|| *対象商品・条件（全商品 / 商品指定 / 金額条件* | |
+|| *CB上限金額* | |
+|| *CB付与タイミング* | |
+
+h6. 露出・クリエイティブ
+|| *バナー（弊社 / 加盟店）加盟店において必要なバナーはサイズも記載* | |
+|| *LP作成（加盟店 / 弊社テンプレ）* | |
+|| *オウンドメディア利用有無（メルマガ / X / WEB / アプリ）* | |
+|| *入稿期限（加盟店側への提出日）* | |",,,,,,,,,Not a Master Ticket,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dave Kobayashi,John Ghanotakis,6371a9d53c26ca7fa0d0325b,5e587cab4befbd0c96ca533e,,,,,,,,,,,Bank Transfer (Ariba),,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1|i2igdn:,,,,,,,,,,,,Maintenance,,,Domestic（国内送金）,,,,,,,,,,,,"*Background*
+_<Provide context by stating the current situation to explain why the request was raised>_
+\\
+\\
+----
+*Objective*
+_<Describe the goals of the request by stating what we want to accomplish>_
+\\
+\\
+----
+*Business Logic*
+_<Provide details on the business flow, its functionality and behavior>_
+\\
+\\
+----
+*Dependencies*
+_<Provide information on any functional and component dependencies on the request>_
+\\
+\\
+----
+*Acceptance Criteria*
+_<Describe the set of conditions required to be met in order for the deliverables to be accepted>_
+\\
+\\",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"{panel} For Block List Requests, list the data points to blacklist {panel}
+
+{panel} For Update Limits Requests, please make sure you update policies in the Github repo: https://github.com/paidy/risk-policy {panel}
+
+----",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Other,,,Monthly,Next business Day,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,10.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,500,,,,,"_Please refer to [UI/UX Request Policy|https://paidy-portal.atlassian.net/wiki/x/Z4HGqw] to understand how to fill in this form._
+-----
+h5. The following must be filled in by the **_Requester_** when creating the request.
+||| *Problem Statement* | |
+||| *Business Strategy* | |
+||| *Business Value* | |
+
+-----
+h5. The following must be filled in by the **_Requester and UX Designer_** together.
+||| *User Story* | |
+||| *Technical Assessment* | |
+||| *Risk Assessment* | |
+||| *Timeline* | |
+
+-----
+h5. The following must be filled in by the **_UX Designer_**.
+||| *Scope* | |
+||| *UX Segment* | |",{panel:BGColor=#FFA233}*Please make sure you update policies in the Github repo - https://github.com/paidy/risk-policy*{panel},,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1056809,MONEY-8319,Support targeted refunds,In Progress,18/Feb/26 2:15 PM
+[0.59 → 0.98] [PROD] Release RC1,MONEY-8278,973670,Sub-task,NEEDS REVIEW,MONEY,Mega Merchants Engineering,software,Srikumar Ganesan,638802a13e79f12e57240cb5,,,NA,,anton.solovyev,712020:dd058d4d-11a8-4224-8e2b-be7ef57fecd3,anton.solovyev,712020:dd058d4d-11a8-4224-8e2b-be7ef57fecd3,anton.solovyev,712020:dd058d4d-11a8-4224-8e2b-be7ef57fecd3,12/Jan/26 12:06 PM,13/Apr/26 10:59 AM,,,,0,,,anton.solovyev,Leandro Galvan,Nina Hanzlikova,,712020:dd058d4d-11a8-4224-8e2b-be7ef57fecd3,630c8f446856bdd60a9e366e,5f6d9576f0d4010070588d37,,,,,,,,,,,,,,,,,,,,,,,,,"h3. Expectations upon completion:
+Add a list of the items expected to be completed for this task to be marked as done. 
+
+* Update X client to version vA.B.C. in repo Y
+
+* Refactor this piece of code which is also touched by the above change. 
+
+----
+
+
+h3. Context:
+Why is this ticket needed? Further details that would be relevant to the person that will complete the task. For example, links to related PRs, links to documentation. 
+
+Notes:
+* Do not put findings or results of a ticket in the description, link them below in the comments.
+
+* Do not put links to Jira tickets in the description, use the link issue button",,,,,,,,AWS-Core-Production (706323744366),,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@80e35b7,,,,,,,,,,,,,Addon,Automation,Component,Field,IssueType,Permission,Plugin,Project,Workflow,,,,,,,,,,,,,,,,"_Please refer to [BX Request Policy|https://paidy-portal.atlassian.net/wiki/x/AQDRr] to understand how to fill in this form._
+
+-----
+
+h5. The following must be filled in by the **_Requester_** when creating the request.
+|| *Scope* | |
+|| *Business Objective* | |
+|| *Desired Outcomes & Expected Results* | |
+|| *Desired Outputs* | |
+|| *Required Content* | |
+|| *Context and Additional Information* | |
+
+h6. Reference
+|| *As Is* || *To Be* ||
+| | |
+| | |
+
+-----
+
+h5. The following must be filled in by the **_Requester and BXVD Designer_** together.
+|| *Urgency* | |
+|| *Timeline* | |
+
+-----
+
+h5. The following must be filled in by the **_BXVD Designer_**.
+|| *Scope* | |",,false,,,,,,,,,,,,,,,,,,,,,,amazon,3 pay,OL,,,,,,,,,,,,,,,,Non Amazon,Non Amazon,Non Amazon,,,,Jeremy Turner,5cf89601955d8c0f3c8cb9a2,,,,,,,,,,,,,,Standard,,,,,,,,,,,0.0,,,,,,,,No,Internal,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No need,No Impact,,,,,,,,,,,,,,"||| *Changeset* ||| *As Is* ||| *To Be* ||| *Reason for Change* |
+||| *Dataset* | | | |
+||| *Entity* | | | |
+||| *Attribute* | | | |
+
+_Dataset: for comprehensive changes in the dataset (e.g., changes affecting more than 3 entities within the dataset) or a new dataset replacing an existing one, provide the datasheet for the new dataset._
+
+_Entity/Attribute: include the Data Dictionary identifier, if applicable; if the name(s) change, append the new name to the existing data dictionary identifier._",,,,,,,,,,,,,,,,Cross domain dependencies,No,,,,,,,"h1. Background 
+
+・// Any relevant information on the context behind the ticket
+
+h1. Definition of done
+
+・// What has to be done for the ticket to be considered done. 
+
+h1. Technical Details (if applicable)
+
+・// Any relevant supporting technical information
+
+h1. External QA strategy (if applicable)
+
+・// What has to be done by a QA representative to verify this change
+
+h1. Notes (if applicable)
+
+・// Questions, references to previous works, etc.","h1. Summary
+
+・
+
+h1. Technical Overview
+
+・
+
+h1. QA/Testing
+
+・
+","【新規加盟店or既存加盟店】
+
+
+
+【問い合わせ元の加盟店名・パートナー名】
+
+
+
+【カート】
+
+
+
+【加盟店からの質問（原文またはLink）】
+
+
+
+【聞きたいポイント・仮説・調査結果等】
+
+
+",,,,,,,,,,,{},,,,,,,,,,,,,,,,,,,services-01,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,None,"If you proceed, this Change Request will be abandoned. Please provide an explanation in the comment below","If you proceed, this Change Request will be marked as Defective. Please add the reference to the Jira ticket explaining the defect introduced by this Change Request.","If you proceed, this Change Request will be marked as Non Compliant. Please provide an explanation in the comment below",,,,,,,,,,,,,Not a Master Ticket,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dave Kobayashi,John Ghanotakis,6371a9d53c26ca7fa0d0325b,5e587cab4befbd0c96ca533e,,,,,,,,,,,Bank Transfer (Ariba),,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1|i1qha6:i,,,,,,,,,,,,Maintenance,,,Domestic（国内送金）,,,,,,,,,,,,"*Background*
+_<Provide context by stating the current situation to explain why the request was raised>_
+\\
+\\
+----
+*Objective*
+_<Describe the goals of the request by stating what we want to accomplish>_
+\\
+\\
+----
+*Business Logic*
+_<Provide details on the business flow, its functionality and behavior>_
+\\
+\\
+----
+*Dependencies*
+_<Provide information on any functional and component dependencies on the request>_
+\\
+\\
+----
+*Acceptance Criteria*
+_<Describe the set of conditions required to be met in order for the deliverables to be accepted>_
+\\
+\\",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"{panel} For Block List Requests, list the data points to blacklist {panel}
+
+{panel} For Update Limits Requests, please make sure you update policies in the Github repo: https://github.com/paidy/risk-policy {panel}
+
+----",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Other,,,Monthly,Next business Day,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,10.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,500,,,,,"_Please refer to [UI/UX Request Policy|https://paidy-portal.atlassian.net/wiki/x/Z4HGqw] to understand how to fill in this form._
+-----
+h5. The following must be filled in by the **_Requester_** when creating the request.
+||| *Problem Statement* | |
+||| *Business Strategy* | |
+||| *Business Value* | |
+
+-----
+h5. The following must be filled in by the **_Requester and UX Designer_** together.
+||| *User Story* | |
+||| *Technical Assessment* | |
+||| *Risk Assessment* | |
+||| *Timeline* | |
+
+-----
+h5. The following must be filled in by the **_UX Designer_**.
+||| *Scope* | |
+||| *UX Segment* | |",{panel:BGColor=#FFA233}*Please make sure you update policies in the Github repo - https://github.com/paidy/risk-policy*{panel},,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,10/Apr/26 6:40 PM;712020:dd058d4d-11a8-4224-8e2b-be7ef57fecd3;from [https://github.com/paidy/core-payments/pull/399|https://github.com/paidy/core-payments/pull/399],559382,MONEY-8108,[Impl] Akka Persistence 0.59 → 0.98,In Progress,10/Apr/26 6:39 PM
+[0.59 → 0.98] [PROD] Migrate data,MONEY-8242,881252,Sub-task,NEEDS REVIEW,MONEY,Mega Merchants Engineering,software,Srikumar Ganesan,638802a13e79f12e57240cb5,,,NA,,anton.solovyev,712020:dd058d4d-11a8-4224-8e2b-be7ef57fecd3,anton.solovyev,712020:dd058d4d-11a8-4224-8e2b-be7ef57fecd3,anton.solovyev,712020:dd058d4d-11a8-4224-8e2b-be7ef57fecd3,02/Dec/25 5:01 PM,07/Apr/26 2:49 PM,,,,0,,,anton.solovyev,Leandro Galvan,Nina Hanzlikova,,712020:dd058d4d-11a8-4224-8e2b-be7ef57fecd3,630c8f446856bdd60a9e366e,5f6d9576f0d4010070588d37,,,,,,,,,,,,,,,,,,,,,,,,,"h3. Expectations upon completion:
+Add a list of the items expected to be completed for this task to be marked as done. 
+
+* Update X client to version vA.B.C. in repo Y
+
+* Refactor this piece of code which is also touched by the above change. 
+
+----
+
+
+h3. Context:
+Why is this ticket needed? Further details that would be relevant to the person that will complete the task. For example, links to related PRs, links to documentation. 
+
+Notes:
+* Do not put findings or results of a ticket in the description, link them below in the comments.
+
+* Do not put links to Jira tickets in the description, use the link issue button",,,,,,,,AWS-Core-Production (706323744366),,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@6c4c42fd,,,,,,,,,,,,,Addon,Automation,Component,Field,IssueType,Permission,Plugin,Project,Workflow,,,,,,,,,,,,,,,,"_Please refer to [BX Request Policy|https://paidy-portal.atlassian.net/wiki/x/AQDRr] to understand how to fill in this form._
+
+-----
+
+h5. The following must be filled in by the **_Requester_** when creating the request.
+|| *Scope* | |
+|| *Business Objective* | |
+|| *Desired Outcomes & Expected Results* | |
+|| *Desired Outputs* | |
+|| *Required Content* | |
+|| *Context and Additional Information* | |
+
+h6. Reference
+|| *As Is* || *To Be* ||
+| | |
+| | |
+
+-----
+
+h5. The following must be filled in by the **_Requester and BXVD Designer_** together.
+|| *Urgency* | |
+|| *Timeline* | |
+
+-----
+
+h5. The following must be filled in by the **_BXVD Designer_**.
+|| *Scope* | |",,false,,,,,,,,,,,,,,,,,,,,,,amazon,3 pay,OL,,,,,,,,,,,,,,,,Non Amazon,Non Amazon,Non Amazon,,,,Jeremy Turner,5cf89601955d8c0f3c8cb9a2,,,,,,,,,,,,,,Standard,,,,,,,,,,,0.0,,,,,,,,No,Internal,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No need,No Impact,,,,,,,,,,,,,,"||| *Changeset* ||| *As Is* ||| *To Be* ||| *Reason for Change* |
+||| *Dataset* | | | |
+||| *Entity* | | | |
+||| *Attribute* | | | |
+
+_Dataset: for comprehensive changes in the dataset (e.g., changes affecting more than 3 entities within the dataset) or a new dataset replacing an existing one, provide the datasheet for the new dataset._
+
+_Entity/Attribute: include the Data Dictionary identifier, if applicable; if the name(s) change, append the new name to the existing data dictionary identifier._",,,,,,,,,,,,,,,,Cross domain dependencies,No,,,,,,,"h1. Background 
+
+・// Any relevant information on the context behind the ticket
+
+h1. Definition of done
+
+・// What has to be done for the ticket to be considered done. 
+
+h1. Technical Details (if applicable)
+
+・// Any relevant supporting technical information
+
+h1. External QA strategy (if applicable)
+
+・// What has to be done by a QA representative to verify this change
+
+h1. Notes (if applicable)
+
+・// Questions, references to previous works, etc.","h1. Summary
+
+・
+
+h1. Technical Overview
+
+・
+
+h1. QA/Testing
+
+・
+","【新規加盟店or既存加盟店】
+
+
+
+【問い合わせ元の加盟店名・パートナー名】
+
+
+
+【カート】
+
+
+
+【加盟店からの質問（原文またはLink）】
+
+
+
+【聞きたいポイント・仮説・調査結果等】
+
+
+",,,,,,,,,,,"{pullrequest={dataType=pullrequest, state=OPEN, stateCount=1}, json={""cachedValue"":{""errors"":[],""summary"":{""pullrequest"":{""overall"":{""count"":1,""lastUpdated"":""2026-04-10T10:45:25.000+0900"",""stateCount"":1,""state"":""OPEN"",""dataType"":""pullrequest"",""open"":true},""byInstanceType"":{""GitHub"":{""count"":1,""name"":""GitHub""}}}}},""isStale"":true}}",,,,,,,,,,,,,,,,,,,services-01,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,None,"If you proceed, this Change Request will be abandoned. Please provide an explanation in the comment below","If you proceed, this Change Request will be marked as Defective. Please add the reference to the Jira ticket explaining the defect introduced by this Change Request.","If you proceed, this Change Request will be marked as Non Compliant. Please provide an explanation in the comment below",,,,,,,,,,,,,Not a Master Ticket,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dave Kobayashi,John Ghanotakis,6371a9d53c26ca7fa0d0325b,5e587cab4befbd0c96ca533e,,,,,,,,,,,Bank Transfer (Ariba),,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1|i1qha7:,,,,,,,,,,,,Maintenance,,,Domestic（国内送金）,,,,,,,,,,,,"*Background*
+_<Provide context by stating the current situation to explain why the request was raised>_
+\\
+\\
+----
+*Objective*
+_<Describe the goals of the request by stating what we want to accomplish>_
+\\
+\\
+----
+*Business Logic*
+_<Provide details on the business flow, its functionality and behavior>_
+\\
+\\
+----
+*Dependencies*
+_<Provide information on any functional and component dependencies on the request>_
+\\
+\\
+----
+*Acceptance Criteria*
+_<Describe the set of conditions required to be met in order for the deliverables to be accepted>_
+\\
+\\",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"{panel} For Block List Requests, list the data points to blacklist {panel}
+
+{panel} For Update Limits Requests, please make sure you update policies in the Github repo: https://github.com/paidy/risk-policy {panel}
+
+----",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Other,,,Monthly,Next business Day,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,10.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,500,,,,,"_Please refer to [UI/UX Request Policy|https://paidy-portal.atlassian.net/wiki/x/Z4HGqw] to understand how to fill in this form._
+-----
+h5. The following must be filled in by the **_Requester_** when creating the request.
+||| *Problem Statement* | |
+||| *Business Strategy* | |
+||| *Business Value* | |
+
+-----
+h5. The following must be filled in by the **_Requester and UX Designer_** together.
+||| *User Story* | |
+||| *Technical Assessment* | |
+||| *Risk Assessment* | |
+||| *Timeline* | |
+
+-----
+h5. The following must be filled in by the **_UX Designer_**.
+||| *Scope* | |
+||| *UX Segment* | |",{panel:BGColor=#FFA233}*Please make sure you update policies in the Github repo - https://github.com/paidy/risk-policy*{panel},,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,559382,MONEY-8108,[Impl] Akka Persistence 0.59 → 0.98,In Progress,06/Apr/26 10:46 AM
+[0.59 → 0.98] Enable dual writes + tag_view read (RC2),MONEY-8238,881242,Sub-task,QA,MONEY,Mega Merchants Engineering,software,Srikumar Ganesan,638802a13e79f12e57240cb5,,,NA,,anton.solovyev,712020:dd058d4d-11a8-4224-8e2b-be7ef57fecd3,anton.solovyev,712020:dd058d4d-11a8-4224-8e2b-be7ef57fecd3,anton.solovyev,712020:dd058d4d-11a8-4224-8e2b-be7ef57fecd3,02/Dec/25 4:56 PM,02/Apr/26 11:08 AM,,,,0,,,anton.solovyev,Leandro Galvan,Nina Hanzlikova,,712020:dd058d4d-11a8-4224-8e2b-be7ef57fecd3,630c8f446856bdd60a9e366e,5f6d9576f0d4010070588d37,,,,,,,,,,,,,,,,,,,,,,,,,"h3. Expectations upon completion:
+Add a list of the items expected to be completed for this task to be marked as done. 
+
+* Update X client to version vA.B.C. in repo Y
+
+* Refactor this piece of code which is also touched by the above change. 
+
+----
+
+
+h3. Context:
+Why is this ticket needed? Further details that would be relevant to the person that will complete the task. For example, links to related PRs, links to documentation. 
+
+Notes:
+* Do not put findings or results of a ticket in the description, link them below in the comments.
+
+* Do not put links to Jira tickets in the description, use the link issue button",,,,,,,,AWS-Core-Production (706323744366),,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,com.atlassian.servicedesk.plugins.approvals.internal.customfield.ApprovalsCFValue@5b4582a8,,,,,,,,,,,,,Addon,Automation,Component,Field,IssueType,Permission,Plugin,Project,Workflow,,,,,,,,,,,,,,,,"_Please refer to [BX Request Policy|https://paidy-portal.atlassian.net/wiki/x/AQDRr] to understand how to fill in this form._
+
+-----
+
+h5. The following must be filled in by the **_Requester_** when creating the request.
+|| *Scope* | |
+|| *Business Objective* | |
+|| *Desired Outcomes & Expected Results* | |
+|| *Desired Outputs* | |
+|| *Required Content* | |
+|| *Context and Additional Information* | |
+
+h6. Reference
+|| *As Is* || *To Be* ||
+| | |
+| | |
+
+-----
+
+h5. The following must be filled in by the **_Requester and BXVD Designer_** together.
+|| *Urgency* | |
+|| *Timeline* | |
+
+-----
+
+h5. The following must be filled in by the **_BXVD Designer_**.
+|| *Scope* | |",,false,,,,,,,,,,,,,,,,,,,,,,amazon,3 pay,OL,,,,,,,,,,,,,,,,Non Amazon,Non Amazon,Non Amazon,,,,Jeremy Turner,5cf89601955d8c0f3c8cb9a2,,,,,,,,,,,,,,Standard,,,,,,,,,,,0.0,,,,,,,,No,Internal,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,No need,No Impact,,,,,,,,,,,,,,"||| *Changeset* ||| *As Is* ||| *To Be* ||| *Reason for Change* |
+||| *Dataset* | | | |
+||| *Entity* | | | |
+||| *Attribute* | | | |
+
+_Dataset: for comprehensive changes in the dataset (e.g., changes affecting more than 3 entities within the dataset) or a new dataset replacing an existing one, provide the datasheet for the new dataset._
+
+_Entity/Attribute: include the Data Dictionary identifier, if applicable; if the name(s) change, append the new name to the existing data dictionary identifier._",,,,,,,,,,,,,,,,Cross domain dependencies,No,,,,,,,"h1. Background 
+
+・// Any relevant information on the context behind the ticket
+
+h1. Definition of done
+
+・// What has to be done for the ticket to be considered done. 
+
+h1. Technical Details (if applicable)
+
+・// Any relevant supporting technical information
+
+h1. External QA strategy (if applicable)
+
+・// What has to be done by a QA representative to verify this change
+
+h1. Notes (if applicable)
+
+・// Questions, references to previous works, etc.","h1. Summary
+
+・
+
+h1. Technical Overview
+
+・
+
+h1. QA/Testing
+
+・
+","【新規加盟店or既存加盟店】
+
+
+
+【問い合わせ元の加盟店名・パートナー名】
+
+
+
+【カート】
+
+
+
+【加盟店からの質問（原文またはLink）】
+
+
+
+【聞きたいポイント・仮説・調査結果等】
+
+
+",,,,,,,,,,,"{pullrequest={dataType=pullrequest, state=OPEN, stateCount=2}, json={""cachedValue"":{""errors"":[],""summary"":{""pullrequest"":{""overall"":{""count"":2,""lastUpdated"":""2026-04-03T13:49:03.000+0900"",""stateCount"":2,""state"":""OPEN"",""dataType"":""pullrequest"",""open"":true},""byInstanceType"":{""GitHub"":{""count"":2,""name"":""GitHub""}}}}},""isStale"":true}}",,,,,,,,,,,,,,,,,,,services-01,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,None,"If you proceed, this Change Request will be abandoned. Please provide an explanation in the comment below","If you proceed, this Change Request will be marked as Defective. Please add the reference to the Jira ticket explaining the defect introduced by this Change Request.","If you proceed, this Change Request will be marked as Non Compliant. Please provide an explanation in the comment below",,,,,,,,,,,,,Not a Master Ticket,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Dave Kobayashi,John Ghanotakis,6371a9d53c26ca7fa0d0325b,5e587cab4befbd0c96ca533e,,,,,,,,,,,Bank Transfer (Ariba),,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1|i1qha3:,,,,,,,,,,,,Maintenance,,,Domestic（国内送金）,,,,,,,,,,,,"*Background*
+_<Provide context by stating the current situation to explain why the request was raised>_
+\\
+\\
+----
+*Objective*
+_<Describe the goals of the request by stating what we want to accomplish>_
+\\
+\\
+----
+*Business Logic*
+_<Provide details on the business flow, its functionality and behavior>_
+\\
+\\
+----
+*Dependencies*
+_<Provide information on any functional and component dependencies on the request>_
+\\
+\\
+----
+*Acceptance Criteria*
+_<Describe the set of conditions required to be met in order for the deliverables to be accepted>_
+\\
+\\",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"{panel} For Block List Requests, list the data points to blacklist {panel}
+
+{panel} For Update Limits Requests, please make sure you update policies in the Github repo: https://github.com/paidy/risk-policy {panel}
+
+----",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Other,,,Monthly,Next business Day,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,10.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,500,,,,,"_Please refer to [UI/UX Request Policy|https://paidy-portal.atlassian.net/wiki/x/Z4HGqw] to understand how to fill in this form._
+-----
+h5. The following must be filled in by the **_Requester_** when creating the request.
+||| *Problem Statement* | |
+||| *Business Strategy* | |
+||| *Business Value* | |
+
+-----
+h5. The following must be filled in by the **_Requester and UX Designer_** together.
+||| *User Story* | |
+||| *Technical Assessment* | |
+||| *Risk Assessment* | |
+||| *Timeline* | |
+
+-----
+h5. The following must be filled in by the **_UX Designer_**.
+||| *Scope* | |
+||| *UX Segment* | |",{panel:BGColor=#FFA233}*Please make sure you update policies in the Github repo - https://github.com/paidy/risk-policy*{panel},,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,559382,MONEY-8108,[Impl] Akka Persistence 0.59 → 0.98,In Progress,17/Mar/26 1:33 PM
