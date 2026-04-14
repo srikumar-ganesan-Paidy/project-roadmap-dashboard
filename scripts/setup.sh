@@ -38,10 +38,12 @@ pip install -r requirements.txt
 echo "✅ Dependencies installed"
 echo ""
 
-# Create example file
-echo "📝 Creating example Excel file..."
-python create_example.py
-echo ""
+# Create example file if needed
+if [ ! -f "data/examples/example_projects.xlsx" ]; then
+    echo "📝 Creating example Excel file..."
+    python scripts/create_example.py
+    echo ""
+fi
 
 echo "=================================="
 echo "✅ Setup complete!"
@@ -52,6 +54,5 @@ echo "  2. Run the app: streamlit run app.py"
 echo ""
 echo "The dashboard will open at: http://localhost:8501"
 echo ""
-echo "Example file created: example_projects.xlsx"
-echo "You can upload this file to test the dashboard."
+echo "Example files available in: data/examples/"
 echo "=================================="

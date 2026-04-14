@@ -5,6 +5,7 @@ Run this after installing requirements.txt
 
 import pandas as pd
 from datetime import datetime, timedelta
+import os
 
 def create_example_file():
     # Create example data
@@ -63,8 +64,12 @@ def create_example_file():
 
     df = pd.DataFrame(data)
 
+    # Create data/examples directory if it doesn't exist
+    output_dir = 'data/examples'
+    os.makedirs(output_dir, exist_ok=True)
+
     # Save to Excel
-    filename = 'example_projects.xlsx'
+    filename = os.path.join(output_dir, 'example_projects.xlsx')
     df.to_excel(filename, index=False)
     print(f"✅ Example Excel file created: {filename}")
     print(f"   - {len(df)} projects")

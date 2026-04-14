@@ -23,37 +23,52 @@ A Streamlit-based dashboard for visualizing project roadmaps from Excel/CSV data
 
 - Python 3.8 or higher
 - pip (Python package manager)
+- Git (for cloning)
 
 ### Installation
 
-1. **Clone the repository**
+**Step 1: Clone the repository**
 ```bash
-git clone <repository-url>
+git clone https://github.com/YOUR_USERNAME/project-roadmap-dashboard.git
 cd project-roadmap-dashboard
 ```
 
-2. **Run setup script**
+**Step 2: Run the setup script**
+
+On **macOS/Linux**:
 ```bash
-# On macOS/Linux:
 chmod +x scripts/setup.sh
 ./scripts/setup.sh
+```
 
-# On Windows:
+On **Windows**:
+```cmd
 scripts\setup.bat
 ```
 
-3. **Activate virtual environment and run**
+The setup script will:
+- ✅ Check Python installation
+- ✅ Create virtual environment
+- ✅ Install dependencies
+- ✅ Create example data files
+
+**Step 3: Run the dashboard**
+
+On **macOS/Linux**:
 ```bash
-# On macOS/Linux:
 source venv/bin/activate
 streamlit run app.py
+```
 
-# On Windows:
+On **Windows**:
+```cmd
 venv\Scripts\activate
 streamlit run app.py
 ```
 
-The dashboard will open in your browser at `http://localhost:8501`
+The dashboard will automatically open in your browser at `http://localhost:8501`
+
+**That's it!** Upload `data/examples/example_projects.xlsx` to test the dashboard.
 
 ## Project Structure
 
